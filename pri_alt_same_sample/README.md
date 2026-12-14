@@ -17,7 +17,6 @@ directions, 1,056 PAF files** (516 distinct main assemblies; a few have two alte
 Under `s3://genomeark/working/staging/all_vs_all_alignments/pri_alt/`:
 
 - `cmaes/<QUERY>_vs_<TARGET>.paf.gz` — filtered alignments (use these).
-  The two files of the pair `GCF_044704955.1` / `GCA_044704965.1` are not uploaded yet.
 - `all_raw/<QUERY>_vs_<TARGET>.paf.gz` — unfiltered FastGA output. This directory also
   holds other main x alternate combinations; take the file names from `pairs.tsv`.
 
