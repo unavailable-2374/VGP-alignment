@@ -8,7 +8,7 @@ directions, 1,056 PAF files** (516 distinct main assemblies; a few have two alte
 
 | file | content |
 |---|---|
-| `pairs.tsv` | one row per alignment file: accessions, organism, assembly names, query/target, aligner, date, size |
+| `pairs.tsv` | one row per alignment file: accessions, organism, assembly names, query/target, date, size |
 | `sibling_assemblies.tsv` | every sibling assembly examined, with `keep` / `reason` |
 | `scripts/` | the scripts that selected the accessions and ran the alignments |
 
@@ -49,12 +49,8 @@ each ordered pair was aligned with default FastGA parameters and `-pafx` (PAF wi
 
 Defaults: `-f10 -c85 -s1000 -l100 -i.7`, no soft-mask option.
 
-- 1,025 files: `scripts/fastga_pair.sh` (FastGA as installed by the sweepga build).
-- 31 files: `scripts/fastga_shared.sh` (`FastGA-shared`, https://github.com/unavailable-2374/fastga-joint-index,
-  reading the same prebuilt indexes).
-
-The `aligner` column of `pairs.tsv` says which. Exact binary revisions were not recorded at
-run time; `raw_date` is the modification date of the raw file (2026).
+`scripts/fastga_pair.sh` shows the command as run. Exact binary revisions were not recorded at
+run time; `raw_date` in `pairs.tsv` is the modification date of the raw file (2026).
 
 ## Step 2: filtering (sweepga 0.1.1)
 
