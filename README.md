@@ -2,6 +2,8 @@
 
 A large-scale genomic alignment pipeline for processing Vertebrate Genomes Project (VGP) assemblies using wfmash on high-performance computing clusters.
 
+> Same-sample primary vs. alternate haplotype alignments (FastGA + sweepga) are documented in [`pri_alt_same_sample/`](pri_alt_same_sample/README.md). The rest of this page describes the wfmash all-vs-all pipeline.
+
 ## Overview
 
 This pipeline performs all-vs-all pairwise genome alignments across 581 vertebrate genome assemblies from the VGP project. It uses [wfmash](https://github.com/waveygang/wfmash) for efficient sequence alignment and is designed to run on SLURM-managed HPC systems.

@@ -1,0 +1,739 @@
+main_accession	main_assembly_name	species_bioproject	alt_accession	assembly_name	assembly_type	assembly_level	organism	keep	reason
+GCA_003287225.2	phaCin_HiC	PRJNA359763	GCA_003287225.3	mPhaCin1.pri	haploid	Chromosome	Phascolarctos cinereus	no	same record (version bump or GCA/GCF pair)
+GCA_003287225.2	phaCin_HiC	PRJNA359763	GCF_003287225.1	phaCin_HiC	haploid	Scaffold	Phascolarctos cinereus	no	same record (version bump or GCA/GCF pair)
+GCA_003287225.2	phaCin_HiC	PRJNA359763	GCA_002099425.1	phaCin_unsw_v4.1	haploid	Contig	Phascolarctos cinereus	no	not a haplotype (legacy/unrelated assembly)
+GCA_003287225.2	phaCin_HiC	PRJNA359763	GCF_002099425.1	phaCin_unsw_v4.1	haploid	Contig	Phascolarctos cinereus	no	not a haplotype (legacy/unrelated assembly)
+GCA_005190385.3	mMonMon2.pri	PRJNA520934	GCA_005190385.4	mMonMon2.pri	haploid	Chromosome	Monodon monoceros	no	same record (version bump or GCA/GCF pair)
+GCA_005190385.3	mMonMon2.pri	PRJNA520934	GCA_005190385.2	NGI_Narwhal_1	haploid	Scaffold	Monodon monoceros	no	same record (version bump or GCA/GCF pair)
+GCA_005190385.3	mMonMon2.pri	PRJNA520934	GCF_005190385.1	NGI_Narwhal_1	haploid	Scaffold	Monodon monoceros	no	same record (version bump or GCA/GCF pair)
+GCA_008658365.1	bAlcTor1 primary	PRJNA566188	GCA_008658355.1	bAlcTor1 alternate	alternate-pseudohaplotype	Contig	Alca torda	yes	haplotype
+GCA_009764595.1	bGeoTri1.pri	PRJNA593040	GCA_009764545.1	bGeoTri1.alt	alternate-pseudohaplotype	Scaffold	Geothlypis trichas	yes	haplotype
+GCA_009769465.1	bTauEry1.pri	PRJNA562246	GCA_009764505.1	bTauEry1.alt	alternate-pseudohaplotype	Contig	Tauraco erythrolophus	yes	haplotype
+GCA_009769525.1	bPteGut1.pri	PRJNA562241	GCA_009769505.1	bPteGut1.alt	alternate-pseudohaplotype	Contig	Pterocles gutturalis	yes	haplotype
+GCA_009769605.1	bBucAby1.pri	PRJNA562182	GCA_009769595.1	bBucAby1.alt	alternate-pseudohaplotype	Contig	Bucorvus abyssinicus	yes	haplotype
+GCA_009819595.1	bMerNub1.pri	PRJNA562222	GCA_009819585.1	bMerNub1.alt	alternate-pseudohaplotype	Contig	Merops nubicus	yes	haplotype
+GCA_009819605.1	bSteHir1.pri	PRJNA558062	GCA_009819605.2	bSteHir1.pri	haploid	Chromosome	Sterna hirundo	no	same record (version bump or GCA/GCF pair)
+GCA_009819605.1	bSteHir1.pri	PRJNA560234	GCA_009819645.1	bSteHir1.alt	alternate-pseudohaplotype	Contig	Sterna hirundo	yes	haplotype
+GCA_009819775.1	bPhoRub2.pri	PRJNA562231	GCA_009819805.1	bPhoRub2.alt	alternate-pseudohaplotype	Contig	Phoenicopterus ruber ruber	yes	haplotype
+GCA_009819825.1	bCarCri1.pri	PRJNA562192	GCA_009819485.1	bCarCri1.alt	alternate-pseudohaplotype	Scaffold	Cariama cristata	yes	haplotype
+GCA_009914755.4	T2T-CHM13v2.0	PRJNA559484	GCF_009914755.1	T2T-CHM13v2.0	haploid	Complete Genome	Homo sapiens	no	same record (version bump or GCA/GCF pair)
+GCA_009914755.4	T2T-CHM13v2.0	PRJNA686988	GCA_016894425.1	ASM1689442v1	haploid	Chromosome	Homo sapiens	no	not a haplotype (legacy/unrelated assembly)
+GCA_011004875.1	bBalReg1.pri	PRJNA562181	GCA_011004865.1	bBalReg1.alt	alternate-pseudohaplotype	Scaffold	Balearica regulorum gibbericeps	yes	haplotype
+GCA_011762505.3	mArvNil1.pat.X	PRJNA608735	GCF_011762505.2	mArvNil1.pat.X	haploid	Chromosome	Arvicanthis niloticus	no	same record (version bump or GCA/GCF pair)
+GCA_011762505.3	mArvNil1.pat.X	PRJNA562178	GCA_011762545.1	mArvNil1.pat	haploid	Scaffold	Arvicanthis niloticus	yes	haplotype
+GCA_011762505.3	mArvNil1.pat.X	PRJNA562178	GCA_011750645.1	mArvNil1.mat	haploid	Scaffold	Arvicanthis niloticus	yes	haplotype
+GCA_013358685.1	fAntMac1.pri	PRJNA561983	GCA_013358685.2	fAntMac1.pri	haploid	Chromosome	Antennarius maculatus	no	same record (version bump or GCA/GCF pair)
+GCA_013358685.1	fAntMac1.pri	PRJNA562173	GCA_013347815.1	fAntMac1.alt	alternate-pseudohaplotype	Contig	Antennarius maculatus	yes	haplotype
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706295.2	bLycPyr6.2.pri	haploid	Chromosome	Lycocorax pyrrhopterus obiensis	no	same record (version bump or GCA/GCF pair)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706015.1	ASM1470601v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706025.1	ASM1470602v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706035.1	ASM1470603v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706055.1	ASM1470605v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706265.1	ASM1470626v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706285.1	ASM1470628v1	haploid	Contig	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706275.1	ASM1470627v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_014706395.1	ASM1470639v1	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014706295.1	bLycPyr6.2.pri	PRJNA604967	GCA_015343275.1	lycPyrSN2	haploid	Scaffold	Lycocorax pyrrhopterus obiensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_014839685.1	fAnaAna1.pri	PRJNA562167	GCA_014839705.1	fAnaAna1.alt	alternate-pseudohaplotype	Contig	Anableps anableps	yes	haplotype
+GCA_014839755.1	bSylBor1.pri	PRJNA562244	GCA_014839765.1	bSylBor1.alt	alternate-pseudohaplotype	Contig	Sylvia borin	yes	haplotype
+GCA_014839995.1	fXenCan1.pri	PRJNA562250	GCA_014839645.1	fXenCan1.alt	alternate-pseudohaplotype	Scaffold	Xenentodon cancila	yes	haplotype
+GCA_016904835.1	bAcaChl1.pri	PRJNA561954	GCA_016904835.3	bAcaChl1.pri	haploid	Chromosome	Acanthisitta chloris	no	same record (version bump or GCA/GCF pair)
+GCA_016904835.1	bAcaChl1.pri	PRJNA562166	GCA_016880875.1	bAcaChl1.alt	alternate-pseudohaplotype	Scaffold	Acanthisitta chloris	yes	haplotype
+GCA_017639485.1	bPluApr1.pri	PRJNA717218	GCA_017639475.1	bPluApr1.alt	alternate-pseudohaplotype	Scaffold	Pluvialis apricaria	yes	haplotype
+GCA_017639555.1	bCicMag1.pri	PRJNA717215	GCA_017639665.1	bCicMag1.alt	alternate-pseudohaplotype	Scaffold	Ciconia maguari	yes	haplotype
+GCA_017639675.1	fAplTae1.pri	PRJNA562176	GCA_017639685.1	fAplTae1.alt	alternate-pseudohaplotype	Scaffold	Aplochiton taeniatus	yes	haplotype
+GCA_020510985.1	fPhoLeu1.pri	PRJNA776880	GCA_020510965.1	fPhoLeu1.alt	alternate-pseudohaplotype	Scaffold	Pholidichthys leucotaenia	yes	haplotype
+GCA_020745685.1	fTauAds1.pri.cur	PRJNA776882	GCA_020745675.1	fTauAds1.alt.cur	alternate-pseudohaplotype	Scaffold	Tautogolabrus adspersus	yes	haplotype
+GCA_020745705.1	bHemCom1.pri.cur	PRJNA776867	GCA_020745695.1	bHemCom1.alt.cur	alternate-pseudohaplotype	Scaffold	Hemiprocne comata	yes	haplotype
+GCA_020745775.1	bTheCae1.pri.cur	PRJNA776872	GCA_020745805.1	bTheCae1.alt.cur	alternate-pseudohaplotype	Scaffold	Theristicus caerulescens	yes	haplotype
+GCA_020746105.1	bTroSur1.pri.cur	PRJNA776873	GCA_020746095.1	bTroSur1.alt.cur	alternate-pseudohaplotype	Scaffold	Trogon surrucura	yes	haplotype
+GCA_020800305.1	bPorHoc1.mat.Z.cur	PRJNA776871	GCA_020801775.1	bPorHoc1.pat.decon	alternate-pseudohaplotype	Scaffold	Porphyrio hochstetteri	yes	haplotype
+GCA_022682495.2	HLdesRot8A.1	PRJNA797394	GCA_022682395.2	HLdesRot8B.1	alternate-pseudohaplotype	Chromosome	Desmodus rotundus	yes	haplotype
+GCA_023333525.2	rAspTig1.1.pri	PRJNA808329	GCA_023333555.2	rAspTig1.1.alt	alternate-pseudohaplotype	Scaffold	Aspidoscelis tigris stejnegeri	yes	haplotype
+GCA_023637945.2	bPhaSup1.pri	PRJNA789234	GCA_023637925.2	bPhaSup1.alt	alternate-pseudohaplotype	Contig	Phaethornis superciliosus	yes	haplotype
+GCA_023851605.1	mTamTet1.pri	PRJNA848843	GCA_023853755.1	mTamTet1.alt	alternate-pseudohaplotype	Scaffold	Tamandua tetradactyla	yes	haplotype
+GCA_024256435.1	CGAR_Hap1	PRJNA836536	GCA_024256425.2	CGAR_prim_01v2	haploid	Chromosome	Clarias gariepinus	no	not a haplotype (legacy/unrelated assembly)
+GCA_024256435.1	CGAR_Hap1	PRJNA836536	GCF_024256425.1	CGAR_prim_01v2	haploid	Chromosome	Clarias gariepinus	no	not a haplotype (legacy/unrelated assembly)
+GCA_024256435.1	CGAR_Hap1	PRJNA836536	GCA_024256465.1	CGAR_Hap2	alternate-pseudohaplotype	Chromosome	Clarias gariepinus	yes	haplotype
+GCA_024294585.1	rVipLat1.pri	PRJNA858072	GCA_024294605.1	rVipLat1.alt	alternate-pseudohaplotype	Scaffold	Vipera latastei	yes	haplotype
+GCA_026018925.1	mTupTan1.pri	PRJNA782001	GCA_026018925.2	mTupTan1.pri	haploid	Chromosome	Tupaia tana	no	same record (version bump or GCA/GCF pair)
+GCA_026018925.1	mTupTan1.pri	PRJNA682446	GCA_026826555.1	mTolMat1	haploid	Scaffold	Tolypeutes matacus	no	different species
+GCA_026229955.1	mPerMan1.1.pri	PRJNA851174	GCA_026229955.2	mPerMan1.1.pri	haploid	Chromosome	Peromyscus maniculatus sonoriensis	no	same record (version bump or GCA/GCF pair)
+GCA_026229955.1	mPerMan1.1.pri	PRJNA777211	GCA_026167925.2	mPerMan1.1.alt	alternate-pseudohaplotype	Scaffold	Peromyscus maniculatus sonoriensis	yes	haplotype
+GCA_026230055.1	mCorTow1.1.hap1	PRJNA896196	GCA_026230055.2	mCorTow1.1.hap1	haploid	Chromosome	Corynorhinus townsendii	no	same record (version bump or GCA/GCF pair)
+GCA_026230055.1	mCorTow1.1.hap1	PRJNA777157	GCA_026230045.2	mCorTow1.1.hap2	haploid	Chromosome	Corynorhinus townsendii	yes	haplotype
+GCA_027410445.1	aDisPic1.pri	PRJNA915386	GCA_027410455.1	aDisPic1.alt	alternate-pseudohaplotype	Scaffold	Discoglossus pictus	yes	haplotype
+GCA_027474245.1	bSphHub1.pri	PRJNA922133	GCA_027474345.1	bSphHub1.alt	alternate-pseudohaplotype	Scaffold	Spheniscus humboldti	yes	haplotype
+GCA_027559615.1	bAcrTri1.pri	PRJNA922139	GCA_027559525.1	bAcrTri1.alt	alternate-pseudohaplotype	Scaffold	Acridotheres tristis	yes	haplotype
+GCA_027563665.1	DD_ASM_mAP_20210503	PRJNA868156	GCA_027563665.2	DD_ASM_mAP_20210503	haploid	Chromosome	Antrozous pallidus	no	same record (version bump or GCA/GCF pair)
+GCA_027563665.1	DD_ASM_mAP_20210503	PRJNA878810	GCA_027595915.1	DD_ASM_mAP_20210503_alt	alternate-pseudohaplotype	Contig	Antrozous pallidus	yes	haplotype
+GCA_027574665.1	bRhyJub1.pri	PRJNA922141	GCA_027595965.1	bRhyJub1.alt	alternate-pseudohaplotype	Scaffold	Rhynochetos jubatus	yes	haplotype
+GCA_027917425.1	aGasCar1.pri	PRJNA923362	GCA_027917415.1	aGasCar1.hap2	haploid	Chromosome	Gastrophryne carolinensis	yes	haplotype
+GCA_027942865.1	fOdoBon6.hap1	PRJNA923338	GCA_027942885.1	fOdoBon6.hap2	haploid	Scaffold	Odontesthes bonariensis	yes	haplotype
+GCA_028020825.1	bPodStr1.pri	PRJNA926650	GCA_028020675.1	bPodStr1.alt	alternate-pseudohaplotype	Scaffold	Podargus strigoides	yes	haplotype
+GCA_028022725.1	fLycPai1.hap2	PRJNA928479	GCA_028021495.1	fLycPai1.hap1	haploid	Scaffold	Lycodopsis pacificus	yes	haplotype
+GCA_028022735.1	bGypBar2.pri	PRJNA927017	GCA_028017155.1	bGypBar2.alt	alternate-pseudohaplotype	Contig	Gypaetus barbatus	yes	haplotype
+GCA_028451465.1	mEreDor1.pri	PRJNA927022	GCA_028500835.1	mEreDor1.alt	alternate-pseudohaplotype	Scaffold	Erethizon dorsatum	yes	haplotype
+GCA_028571685.1	mHetBru1.pri	PRJNA932717	GCA_028571665.1	mHetBru1.alt	alternate-pseudohaplotype	Scaffold	Heterohyrax brucei	yes	haplotype
+GCA_028858755.1	bAraAra1.hap1	PRJNA935292	GCA_028858555.1	bAraAra1.hap2	haploid	Chromosome	Ara ararauna	yes	haplotype
+GCA_029215775.1	rAnnSte1.0.hap1	PRJNA937274	GCA_029215795.1	rAnnSte1.0.hap2	haploid	Scaffold	Anniella stebbinsi	yes	haplotype
+GCA_029215775.1	rAnnSte1.0.hap1	taxon:2202111	GCA_051312515.2	rAnnSte1.2_hap1	haploid	Chromosome	Anniella stebbinsi	yes	haplotype
+GCA_029215775.1	rAnnSte1.0.hap1	taxon:2202111	GCA_051312545.2	rAnnSte1.2_hap2	haploid	Chromosome	Anniella stebbinsi	yes	haplotype
+GCA_030020295.1	rGavGan2.hap2	PRJNA972737	GCA_030020385.1	rGavGan2.hap1	haploid	Scaffold	Gavialis gangeticus	yes	haplotype
+GCA_030035585.1	mDugDug1.hap1	PRJNA970804	GCA_030020955.1	mDugDug1.hap2	haploid	Scaffold	Dugong dugon	yes	haplotype
+GCA_030412105.1	rCycPin1.hap1	PRJNA986166	GCA_030412085.1	rCycPin1.hap2	haploid	Scaffold	Cyclura pinguis	yes	haplotype
+GCA_030463565.1	bPelCri1.pri	PRJNA986544	GCA_030449815.1	bPelCri1.alt	alternate-pseudohaplotype	Contig	Pelecanus crispus	yes	haplotype
+GCA_030848825.1	DD_mTadBra1_pri	PRJNA996136	GCA_030848815.1	DD_mTadBra1_alt	alternate-pseudohaplotype	Contig	Tadarida brasiliensis	yes	haplotype
+GCA_030867105.1	rLiaOli1.hap1	PRJNA1008638	GCA_030867085.1	rLiaOli1.hap2	haploid	Chromosome	Liasis olivaceus	yes	haplotype
+GCA_030867145.1	bOpiHoa1.hap1	PRJNA1008722	GCA_030867165.1	bOpiHoa1.hap2	haploid	Chromosome	Opisthocomus hoazin	yes	haplotype
+GCA_031468815.1	bMorBas2.hap2	PRJNA1010264	GCA_031468805.1	bMorBas2.hap1	haploid	Chromosome	Morus bassanus	yes	haplotype
+GCA_031876335.1	mHipLar1.pri	PRJNA1009067	GCA_031878685.1	mHipLar1.alt	alternate-pseudohaplotype	Scaffold	Hipposideros larvatus	yes	haplotype
+GCA_031877795.1	bStrAlu1.hap1	PRJNA1008725	GCA_031877785.1	bStrAlu1.hap2	haploid	Chromosome	Strix aluco	yes	haplotype
+GCA_031878675.1	mThoBot2.hap1	PRJNA1015670	GCA_031878665.1	mThoBot2.hap2	haploid	Chromosome	Megascapheus bottae	yes	haplotype
+GCA_031878705.1	mTapInd1.hap2	PRJNA1020143	GCA_031878655.1	mTapInd1.hap1	haploid	Chromosome	Tapirus indicus	yes	haplotype
+GCA_031885435.1	bPasSan2.pri	PRJNA1014448	GCA_031876245.1	bPasSan2.alt	alternate-pseudohaplotype	Scaffold	Passerculus sandwichensis	yes	haplotype
+GCA_031893055.1	aLepFus1.hap2	PRJNA1007264	GCA_031893055.2	aLepFus1.hap2	haploid	Chromosome	Leptodactylus fuscus	no	same record (version bump or GCA/GCF pair)
+GCA_031893055.1	aLepFus1.hap2	PRJNA1008724	GCA_031893025.1	aLepFus1.hap1	haploid	Chromosome	Leptodactylus fuscus	yes	haplotype
+GCA_032164245.1	rSteOdo2_p1.1	PRJNA1016400	GCA_032164245.2	rSteOdo2_p1.1	haploid	Chromosome	Sternotherus odoratus	no	same record (version bump or GCA/GCF pair)
+GCA_032164245.1	rSteOdo2_p1.1	PRJNA1001863	GCA_032164215.2	rSteOdo2_a1.1	alternate-pseudohaplotype	Scaffold	Sternotherus odoratus	yes	haplotype
+GCA_033349115.1	rMacSuw1.hap2	PRJNA1008721	GCA_033296515.1	rMacSuw1.hap1	haploid	Chromosome	Macrochelys suwanniensis	yes	haplotype
+GCA_034619465.1	bLepDis1.hap2	PRJNA1048942	GCA_034619455.1	bLepDis1.hap1	haploid	Chromosome	Leptosomus discolor	yes	haplotype
+GCA_035046505.1	rTilSci1.hap2	PRJNA1061193	GCA_035046495.1	rTilSci1.hap1	haploid	Chromosome	Tiliqua scincoides	yes	haplotype
+GCA_035083965.1	klBraLanc5.hap2	PRJNA1049444	GCA_035149815.1	klBraLanc5.hap1	haploid	Chromosome	Branchiostoma lanceolatum	yes	haplotype
+GCA_035084275.1	sHydCol1.hap2	PRJNA1061195	GCA_035084065.1	sHydCol1.hap1	haploid	Chromosome	Hydrolagus colliei	yes	haplotype
+GCA_036010785.1	bAmmMar1.pri	PRJNA1061555	GCA_036010685.1	bAmmMar1.alt	alternate-pseudohaplotype	Scaffold	Ammospiza maritima maritima	yes	haplotype
+GCA_036172795.1	aPelIbe1.pri	PRJNA1062339	GCA_036172775.1	aPelIbe1.hap1	haploid	Scaffold	Pelodytes ibericus	yes	haplotype
+GCA_036172795.1	aPelIbe1.pri	PRJNA1062339	GCA_036172765.1	aPelIbe1.hap2	haploid	Scaffold	Pelodytes ibericus	yes	haplotype
+GCA_036417435.1	mIniGeo1.hap1	PRJNA1067659	GCA_036417475.1	mIniGeo1.hap2	haploid	Chromosome	Inia geoffrensis	yes	haplotype
+GCA_036417535.1	bChlMac1.mat	PRJNA1067650	GCA_036418225.1	bChlMac1.pat	haploid	Chromosome	Chlamydotis macqueenii	yes	haplotype
+GCA_036426135.1	mEquCab1.pat	PRJNA1068121	GCA_036418255.1	mEquCab1.mat	haploid	Chromosome	Equus caballus	yes	haplotype
+GCA_036784965.1	fSalAlp2_p1.0	PRJNA1003087	GCA_036784925.1	fSalAlp2_a1.0	alternate-pseudohaplotype	Scaffold	Salvelinus alpinus oquassa	yes	haplotype
+GCA_036873955.1	bMerOct1.hap1	PRJNA1076174	GCA_036850655.1	bMerOct1.hap2	haploid	Chromosome	Mergus octosetaceus	yes	haplotype
+GCA_037038515.1	mMicPen1.hap1	PRJNA1082380	GCA_037039175.1	mMicPen1.hap2	haploid	Chromosome	Microtus pennsylvanicus	yes	haplotype
+GCA_037038545.1	mRhyNas2.hap1	PRJNA1079320	GCA_037038555.1	mRhyNas2.hap2	haploid	Chromosome	Rhynchonycteris naso	yes	haplotype
+GCA_037038545.1	mRhyNas2.hap1	PRJNA1079320	GCA_031021685.1	BBF_mRhyNas_v1	haploid	Scaffold	Rhynchonycteris naso	no	not a haplotype (legacy/unrelated assembly)
+GCA_037039145.1	fFunDia1.hap1	PRJNA1074739	GCA_037038625.1	fFunDia1.hap2	haploid	Chromosome	Fundulus diaphanus	yes	haplotype
+GCA_037157525.1	mMolAlv2.hap1	PRJNA1085220	GCA_037176705.1	mMolAlv2.hap2	haploid	Chromosome	Molossus alvarezi	yes	haplotype
+GCA_037157525.1	mMolAlv2.hap1	PRJNA1085220	GCA_031001765.1	BBF_mMolAlv_v1	haploid	Scaffold	Molossus alvarezi	no	not a haplotype (legacy/unrelated assembly)
+GCA_037306005.1	aRhiDor1.hap1	PRJNA1086928	GCA_037306015.1	aRhiDor1.hap2	haploid	Chromosome	Rhinophrynus dorsalis	yes	haplotype
+GCA_037962945.1	bSarPap1.hap1	PRJNA1094962	GCA_037950955.1	bSarPap1.hap2	haploid	Chromosome	Sarcoramphus papa	yes	haplotype
+GCA_038024135.1	fCypVen1.hap2	PRJNA1095481	GCA_038021265.1	fCypVen1.hap1	haploid	Chromosome	Cyprinella venusta	yes	haplotype
+GCA_038048845.1	aMixFle1.hap1	PRJNA1096747	GCA_038048865.1	aMixFle1.hap2	haploid	Chromosome	Mixophyes fleayi	yes	haplotype
+GCA_038355195.1	fOsmMor3.pri	PRJNA1099254	GCA_038355625.1	fOsmMor3.standard.alt	alternate-pseudohaplotype	Contig	Osmerus mordax	yes	haplotype
+GCA_038363095.2	mArtLit1.hap1	PRJNA1080658	GCA_038363095.4	mArtLit1.hap1	haploid	Chromosome	Artibeus lituratus	no	same record (version bump or GCA/GCF pair)
+GCA_038363095.2	mArtLit1.hap1	PRJNA1085232	GCA_038363175.3	mArtLit1.hap2	haploid	Chromosome	Artibeus lituratus	yes	haplotype
+GCA_038363145.1	mArtInt1.hap1	PRJNA1085208	GCA_038363225.1	mArtInt1.hap2	haploid	Chromosome	Artibeus intermedius	yes	haplotype
+GCA_038501925.1	aXenPet1.paternal.cur	PRJNA1104629	GCA_038501915.1	aXenPet1.maternal.cur	haploid	Chromosome	Xenopus petersii	yes	haplotype
+GCA_039655065.1	mGloMut1.hap1	PRJNA1101976	GCA_039656995.1	mGloMut1.hap2	haploid	Chromosome	Glossophaga mutica	yes	haplotype
+GCA_039720435.1	bAmaOch1.hap1	PRJNA1103237	GCA_039720425.1	bAmaOch1.hap2	haploid	Chromosome	Amazona ochrocephala	yes	haplotype
+GCA_039878825.1	bCotChi1.hap2	PRJNA1112841	GCA_039878515.1	bCotChi1.hap1	haploid	Chromosome	Excalfactoria chinensis	yes	haplotype
+GCA_039880945.1	mMolNig1.hap1	PRJNA1114690	GCA_039880925.1	mMolNig1.hap2	haploid	Chromosome	Molossus nigricans	yes	haplotype
+GCA_039880945.1	mMolNig1.hap1	PRJNA1114690	GCA_026936385.1	BBF_mMolNig1_v1	haploid	Scaffold	Molossus nigricans	no	not a haplotype (legacy/unrelated assembly)
+GCA_039906565.1	bAegAlb1.hap1	PRJNA1112837	GCA_039906465.1	bAegAlb1.hap2	haploid	Chromosome	Aegotheles albertisi	yes	haplotype
+GCA_040206685.1	aAscTru1.hap1	PRJNA1108278	GCA_040206675.1	aAscTru1.hap2	haploid	Chromosome	Ascaphus truei	yes	haplotype
+GCA_040805955.1	T2T-sheep1.0	PRJNA1033229	GCA_041121725.1	T2T-sheep1.0M	haploid	Chromosome	Ovis aries	no	not a haplotype (legacy/unrelated assembly)
+GCA_040805955.1	T2T-sheep1.0	PRJNA1033229	GCA_040836155.1	T2T-sheep1.0P	haploid	Chromosome	Ovis aries	no	not a haplotype (legacy/unrelated assembly)
+GCA_040939525.1	ASM4093952v1	PRJNA837961	GCA_040939495.1	ASM4093949v1	alternate-pseudohaplotype	Contig	Protopterus annectens	yes	haplotype
+GCA_040954625.2	keBalMisa1.hap1	PRJNA1236350	GCA_040954595.2	keBalMisa1.hap2	haploid	Chromosome	Balanoglossus misakiensis	yes	haplotype
+GCA_040955705.1	LycPic1.final.hap2	PRJNA1102376	GCA_040955645.1	LycPic1.final.hap1	haploid	Chromosome	Lycaon pictus	yes	haplotype
+GCA_042242135.1	fArrGeo1.hap2	PRJNA1074349	GCA_042242115.1	fArrGeo1.hap1	haploid	Chromosome	Arripis georgiana	yes	haplotype
+GCA_043250625.1	fSebFas1.pri	PRJNA1166241	GCA_043250585.1	fSebFas1.alt	alternate-pseudohaplotype	Contig	Sebastes fasciatus	yes	haplotype
+GCA_043290085.1	mRhyPet1.hap1	PRJNA1166243	GCA_043290065.1	mRhyPet1.hap2	haploid	Chromosome	Rhynchocyon petersi	yes	haplotype
+GCA_043727835.1	ASM4372783v1	PRJNA949177	GCA_043727795.1	ASM4372779v1	alternate-pseudohaplotype	Scaffold	Aselliscus stoliczkanus	yes	haplotype
+GCA_043728065.1	ASM4372806v1	PRJNA938462	GCA_043727925.1	ASM4372792v1	alternate-pseudohaplotype	Contig	Rhinolophus affinis	yes	haplotype
+GCA_043728145.1	ASM4372814v1	PRJNA939732	GCA_043728055.1	ASM4372805v1	alternate-pseudohaplotype	Contig	Rhinolophus trifoliatus	yes	haplotype
+GCA_043748575.1	ASM4374857v1	PRJNA955779	GCA_043748905.1	ASM4374890v1	alternate-pseudohaplotype	Contig	Rhinolophus perniger lanosus	yes	haplotype
+GCA_043748645.1	mMopCon1.pri	PRJNA940057	GCA_043748645.2	mMopCon1.pri	haploid	Chromosome	Mops condylurus	no	same record (version bump or GCA/GCF pair)
+GCA_043748645.1	mMopCon1.pri	PRJNA949178	GCA_043748605.1	ASM4374860v1	alternate-pseudohaplotype	Contig	Mops condylurus	yes	haplotype
+GCA_043880285.1	ASM4388028v1	PRJNA938463	GCA_043880225.1	ASM4388022v1	alternate-pseudohaplotype	Contig	Doryrhina cyclops	yes	haplotype
+GCA_043880425.1	ASM4388042v1	PRJNA938455	GCA_043880365.1	ASM4388036v1	alternate-pseudohaplotype	Contig	Rhinolophus yonghoiseni	yes	haplotype
+GCA_043880545.1	ASM4388054v1	PRJNA971926	GCA_043880455.1	ASM4388045v1	alternate-pseudohaplotype	Contig	Rhinopoma microphyllum	yes	haplotype
+GCA_043880595.1	ASM4388059v1	PRJNA940731	GCA_043880535.1	ASM4388053v1	alternate-pseudohaplotype	Contig	Megaderma spasma	yes	haplotype
+GCA_044231665.1	SynOce1_v1.hap1	PRJNA1150103	GCA_044231645.1	SynOce1_v1.hap2	haploid	Chromosome	Neosynchiropus ocellatus	yes	haplotype
+GCA_044231675.1	ASM4423167v1	PRJNA1150105	GCA_044231685.1	ASM4423168v1	haploid	Chromosome	Synchiropus picturatus	no	not a haplotype (legacy/unrelated assembly)
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180972	GCA_045519325.1	bGuaGua1 haplotype 2	haploid	Chromosome	Guaruba guarouba	yes	haplotype
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_046562875.2	mPanOnc1 haplotype 2	haploid	Chromosome	Panthera onca	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCF_046562875.1	mPanOnc1 haplotype 2	haploid	Chromosome	Panthera onca	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_045364805.1	bWilVid1 haplotype 2	haploid	Chromosome	Willisornis vidua	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_045364785.1	rPodExp1 haplotype 1	haploid	Chromosome	Podocnemis expansa	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_045345505.1	bMorGui1 haplotype 1	haploid	Chromosome	Morphnus guianensis	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_046562985.1	mTriInu1 haplotype 1	haploid	Chromosome	Trichechus inunguis	no	different species
+GCA_045345405.1	bGuaGua1 haplotype 1	PRJNA1180976	GCA_046562885.2	mPanOnc1 haplotype 1	haploid	Chromosome	Panthera onca	no	different species
+GCA_045362495.1	fLetNeb1.hap1	PRJNA1074345	GCA_045362485.1	fLetNeb1.hap2	haploid	Chromosome	Lethrinus nebulosus	yes	haplotype
+GCA_045363895.1	fPriTyp1.hap1	PRJNA1074346	GCA_045363885.1	fPriTyp1.hap2	haploid	Chromosome	Pristipomoides typus	yes	haplotype
+GCA_045781085.1	rPanTec1.hap2	PRJNA1183334	GCA_045781095.1	rPanTec1.hap1	haploid	Chromosome	Pangshura tecta	yes	haplotype
+GCA_045843805.1	mUroPar1.hap1	PRJNA1179444	GCA_045843765.1	mUroPar1.hap2	haploid	Chromosome	Urocitellus parryii	yes	haplotype
+GCA_046126795.1	rDibSmi1.hap1	PRJNA1195036	GCA_046126825.1	rDibSmi1.hap2	haploid	Chromosome	Dibamus cf. smithi	yes	haplotype
+GCA_046129655.1	bCyaCrs1.hap1	PRJNA1183835	GCA_046129645.1	bCyaCrs1.hap2	haploid	Chromosome	Cyanocitta cristata	yes	haplotype
+GCA_046129695.1	bLonStr1.mat	PRJNA1188146	GCA_046129705.1	bLonStr1.pat	haploid	Chromosome	Lonchura striata	yes	haplotype
+GCA_046255685.1	fAmbSpe1.hap1	PRJNA1200670	GCA_046255725.1	fAmbSpe1.hap2	haploid	Chromosome	Amblyopsis spelaea	yes	haplotype
+GCA_047511565.1	fPolLow2.hap1	PRJNA1217005	GCA_047511595.1	fPolLow2.hap2	haploid	Chromosome	Polymixia lowei	yes	haplotype
+GCA_047511655.1	mCasCan1.hap1v2	PRJNA1197684	GCA_047511655.2	mCasCan1.hap1v2	haploid	Chromosome	Castor canadensis	no	same record (version bump or GCA/GCF pair)
+GCA_047511655.1	mCasCan1.hap1v2	PRJNA1217009	GCA_047511605.2	mCasCan1.hap2v2	haploid	Chromosome	Castor canadensis	no	not a haplotype (legacy/unrelated assembly)
+GCA_047715975.1	rBraPum1.hap1	PRJNA1172112	GCA_047715975.2	rBraPum1.hap1	haploid	Chromosome	Bradypodion pumilum	no	same record (version bump or GCA/GCF pair)
+GCA_047715975.1	rBraPum1.hap1	PRJNA1217012	GCA_035047305.1	BraPum1.0	haploid	Scaffold	Bradypodion pumilum	no	not a haplotype (legacy/unrelated assembly)
+GCA_047715975.1	rBraPum1.hap1	PRJNA1217012	GCA_035047345.1	BraVen1.1	haploid	Scaffold	Bradypodion ventrale	no	different species
+GCA_047715975.1	rBraPum1.hap1	PRJNA1217012	GCA_047715955.2	rBraPum1.hap2	haploid	Chromosome	Bradypodion pumilum	yes	haplotype
+GCA_047830755.1	bZonAlb1.hap1	PRJNA1217013	GCA_047774235.1	bZonAlb1.hap2	haploid	Chromosome	Zonotrichia albicollis	yes	haplotype
+GCA_047922985.1	bEudEle1_v1.hap1	PRJNA1226602	GCA_047922975.1	bEudEle1_v1.hap2	alternate-pseudohaplotype	Chromosome	Eudromia elegans	yes	haplotype
+GCA_048126345.1	mNotTyp1.pri	PRJNA1193092	GCA_048126345.2	mNotTyp1.pri	haploid	Chromosome	Notoryctes typhlops	no	same record (version bump or GCA/GCF pair)
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJNA1228043	GCA_048127205.1	SpiSpi1_v1.hap2	haploid	Chromosome	Spinachia spinachia	yes	haplotype
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_049640105.1	fKniPan1.1	haploid	Chromosome	Knipowitschia panizzae	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_049638825.1	fTriTrp1.1	haploid	Chromosome	Tripterygion tripteronotum	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_977009215.1	Acipenser_sturio.ASTU1.1.dna.toplevel	haploid	Scaffold	Acipenser sturio	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_978021935.1	bParMaj1.1_alternate	haploid	Chromosome	Parus major	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_978021925.1	bParMaj1.1_primary	haploid	Chromosome	Parus major	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_963978565.1	Citrullus_colocynthis.asm-v1	haploid	Chromosome	Citrullus colocynthis	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_977927465.2	mCanAur2_v2	haploid	Chromosome	Canis aureus	no	different species
+GCA_048126635.1	SpiSpi1_v1.hap1	PRJEB66264	GCA_984586925.1	Wild_boar_Netherlands	haploid	Scaffold	Sus scrofa	no	different species
+GCA_048126745.1	DamDam1_v1.mat	PRJNA1392646	GCA_048127045.1	DamDam1_v1.pat	haploid	Chromosome	Dama dama	yes	haplotype
+GCA_048128725.1	fSymNem1.1_haplotype_1	PRJNA1077315	GCA_048128715.1	fSymNem1.1_haplotype_2	haploid	Chromosome	Symphorus nematophorus	no	not a haplotype (legacy/unrelated assembly)
+GCA_048128805.1	fCenGer3.hap1.cur.20231027	PRJNA1120813	GCA_048129085.1	fCenGer3.hap2.cur.20231027	haploid	Chromosome	Centroberyx gerrardi	yes	haplotype
+GCA_048129055.1	fCaeTer1.1_haplotype_1	PRJNA1120816	GCA_048129025.1	fCaeTer1.1_haplotype_2	haploid	Chromosome	Caesio teres	no	not a haplotype (legacy/unrelated assembly)
+GCA_048129235.1	fEpiMut1.hap1.cur.20240206	PRJNA1120806	GCA_048129065.1	fEpiMut1.hap2.cur.20240206	haploid	Chromosome	Epinephelus rankini	yes	haplotype
+GCA_048301445.1	SynTyp1_v1.hap1	PRJNA1226604	GCA_048301605.1	SynTyp1_v1.hap2	haploid	Chromosome	Syngnathus typhle	yes	haplotype
+GCA_048301465.1	ASM4830146v1	PRJNA1226614	GCA_048301475.1	ASM4830147v1	haploid	Chromosome	Aulostomus maculatus	no	not a haplotype (legacy/unrelated assembly)
+GCA_048537225.1	ASM4853722v1	PRJNA1140589	GCA_048537235.1	ASM4853723v1	haploid	Chromosome	Polymixia cf. hollisterae	no	not a haplotype (legacy/unrelated assembly)
+GCA_048544225.1	fCoiMys1.hap2	PRJNA1227367	GCA_048544215.1	fCoiMys1.hap1	haploid	Chromosome	Coilia mystus	yes	haplotype
+GCA_048565345.1	aManAur1.hap1	PRJNA1232177	GCA_048565335.1	aManAur1.hap2	haploid	Chromosome	Mantella aurantiaca	yes	haplotype
+GCA_048565385.1	mSaiBol1.pri	PRJNA1230199	GCA_048565415.1	mSaiBol1.alt	alternate-pseudohaplotype	Scaffold	Saimiri boliviensis	yes	haplotype
+GCA_048569125.1	fDirArg3.hap1	PRJNA1235751	GCA_048569135.1	fDirArg3.hap2	haploid	Scaffold	Diretmus argenteus	yes	haplotype
+GCA_048569485.1	aAnoBae1.hap1	PRJNA1235750	GCA_048569465.1	aAnoBae1.hap2	haploid	Chromosome	Anomaloglossus baeobatrachus	yes	haplotype
+GCA_048593225.1	ASM4859322v1	PRJNA1236391	GCA_048593325.1	ASM4859332v1	haploid	Chromosome	Sarcophilus harrisii	no	not a haplotype (legacy/unrelated assembly)
+GCA_048593235.1	ASM4859323v1	PRJNA1236394	GCA_048593295.1	ASM4859329v1	haploid	Chromosome	Sminthopsis crassicaudata	no	not a haplotype (legacy/unrelated assembly)
+GCA_048593285.1	ASM4859328v1	PRJNA1236393	GCA_048593245.1	ASM4859324v1	haploid	Chromosome	Dasyurus maculatus	no	not a haplotype (legacy/unrelated assembly)
+GCA_048628825.1	ASM4862882v1	PRJNA1232180	GCA_048544195.1	ASM4854419v1	haploid	Chromosome	Menidia menidia	no	not a haplotype (legacy/unrelated assembly)
+GCA_048771875.1	mCteGun2.hap1	PRJNA1237860	GCA_048771865.1	mCteGun2.hap2	haploid	Chromosome	Ctenodactylus gundi	yes	haplotype
+GCA_048771995.1	bTaeGut7.mat	PRJNA1236351	GCA_048772025.1	bTaeGut7.pat	haploid	Chromosome	Taeniopygia guttata	yes	haplotype
+GCA_048771995.1	bTaeGut7.mat	PRJNA1236351	GCA_055505145.1	bTaeGut10.grc	haploid	Scaffold	Taeniopygia guttata	no	not a haplotype (legacy/unrelated assembly)
+GCA_048772815.1	mCalLat2.hap1	PRJNA1237861	GCA_048772825.1	mCalLat2.hap2	haploid	Chromosome	Callospermophilus lateralis	yes	haplotype
+GCA_048772815.1	mCalLat2.hap1	PRJNA1237861	GCF_048772825.1	mCalLat2.hap2	haploid	Chromosome	Callospermophilus lateralis	no	RefSeq mirror of a kept GenBank accession
+GCA_048934315.1	UKy_Petmar_22M1.pri1.0	PRJNA1241875	GCA_048941845.1	UKy_Petmar_22M1.alt1.0	alternate-pseudohaplotype	Contig	Petromyzon marinus	yes	haplotype
+GCA_049082185.1	fCriAus1.1_haplotype_1	PRJNA1074347	GCA_049082045.1	fCriAus1.1_haplotype_2	haploid	Chromosome	Cristiceps australis	no	not a haplotype (legacy/unrelated assembly)
+GCA_049354715.1	calJac240_pri	PRJNA1229622	GCA_049354655.1	calJac240_alt	alternate-pseudohaplotype	Chromosome	Callithrix jacchus	yes	haplotype
+GCA_901699155.2	bStrTur1.2	PRJEB32727	GCA_901699165.2	bStrTur1.2 alternate haplotype	alternate-pseudohaplotype	Contig	Streptopelia turtur	yes	haplotype
+GCA_901765095.2	aMicUni1.2	PRJEB32739	GCA_901765105.1	aMicUni1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Microcaecilia unicolor	yes	haplotype
+GCA_902686455.2	mSciVul1.2	PRJEB35380	GCF_902686455.1	mSciVul1.2	haploid	Chromosome	Sciurus vulgaris	no	same record (version bump or GCA/GCF pair)
+GCA_902686455.2	mSciVul1.2	PRJEB35381	GCA_902685485.1	mSciVul1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sciurus vulgaris	yes	haplotype
+GCA_903797595.2	bEriRub2.2	PRJEB38658	GCF_903797595.1	bEriRub2.2	haploid	Chromosome	Erithacus rubecula	no	same record (version bump or GCA/GCF pair)
+GCA_903797595.2	bEriRub2.2	PRJEB38659	GCA_903797565.2	bEriRub2.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Erithacus rubecula	yes	haplotype
+GCA_903992545.1	mPipPip1.1	PRJEB39566	GCA_965203405.2	mPipPip2.hap1.2	haploid	Chromosome	Pipistrellus pipistrellus	no	different specimen (mPipPip2 vs mPipPip1)
+GCA_903992545.1	mPipPip1.1	PRJEB39566	GCA_965204225.2	mPipPip2.hap2.2	haploid	Scaffold	Pipistrellus pipistrellus	no	different specimen (mPipPip2 vs mPipPip1)
+GCA_903992545.1	mPipPip1.1	PRJEB39566	GCA_903992515.1	mPipPip1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Pipistrellus pipistrellus	yes	haplotype
+GCA_905171665.2	fTraTra1.2	PRJEB42172	GCF_905171665.1	fTraTra1.2	haploid	Chromosome	Trachurus trachurus	no	same record (version bump or GCA/GCF pair)
+GCA_905171665.2	fTraTra1.2	PRJEB42240	GCA_905171655.2	fTraTra1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Trachurus trachurus	yes	haplotype
+GCA_905171665.2	fTraTra1.2	PRJEB42240	GCA_964275015.1	jmKudSpea1.1	haploid	Contig	Kudoa sp. trachurus	no	different species
+GCA_905171665.2	fTraTra1.2	PRJEB42240	GCA_964276805.1	jmKudSpea1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Kudoa sp. trachurus	no	different species
+GCA_905319855.2	mCanLor1.2	PRJEB43409	GCA_905319845.1	mCanLor1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Canis lupus	yes	haplotype
+GCA_907165065.1	bCapEur3.1	PRJEB44830	GCA_907165095.1	bCapEur3.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Caprimulgus europaeus	yes	haplotype
+GCA_910589615.1	fTauBub2.1	PRJEB45118	GCA_910589325.1	fTauBub2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Taurulus bubalis	yes	haplotype
+GCA_910591455.2	fPhoGun1.2	PRJEB45449	GCF_910591455.1	fPhoGun1.2	haploid	Chromosome	Pholis gunnellus	no	same record (version bump or GCA/GCF pair)
+GCA_910591455.2	fPhoGun1.2	PRJEB43809	GCA_910591705.2	fPhoGun1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Pholis gunnellus	yes	haplotype
+GCA_918807975.1	kaAplTurb1.1	PRJEB45189	GCA_918843895.1	kaAplTurb1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Aplidium turbinatum	yes	haplotype
+GCA_933228915.1	fTelBon1.1	PRJEB51033	GCA_933228925.1	fTelBon1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Telmatherina bonti	yes	haplotype
+GCA_936440315.1	fBarBab1.1	PRJEB51453	GCA_936446605.1	fBarBab1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Barbus barbus	yes	haplotype
+GCA_944039275.1	fDanRer4.1	PRJEB52651	GCA_944039255.1	fDanRer4.1 alternate haplotype	alternate-pseudohaplotype	Contig	Danio rerio	yes	haplotype
+GCA_946808225.1	fSilAri3.1	PRJEB55446	GCA_946807865.1	fSilAri3.1 alternate haplotype	alternate-pseudohaplotype	Contig	Silurus aristotelis	yes	haplotype
+GCA_947034865.1	fBarBar1.1	PRJEB55341	GCA_947034905.1	fBarBar1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Barbatula barbatula	yes	haplotype
+GCA_947247035.1	rVipUrs1.1	PRJEB55895	GCA_947247025.1	rVipUrs1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Vipera ursinii	yes	haplotype
+GCA_947561715.1	kaAscMent1.1	PRJEB56132	GCA_947561685.1	kaAscMent1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Ascidia mentula	yes	haplotype
+GCA_947623445.1	kaClaLepa1.1	PRJEB57668	GCA_947623165.1	kaClaLepa1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Clavelina lepadiformis	yes	haplotype
+GCA_947650265.1	fSymMel2.1	PRJEB56370	GCA_947650305.1	fSymMel2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Symphodus melops	yes	haplotype
+GCA_949152265.1	fPhoPho1.1	PRJEB59308	GCA_949152275.1	fPhoPho1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Phoxinus phoxinus	yes	haplotype
+GCA_949316315.1	mMusMuc1.1	PRJEB59719	GCA_949316305.1	mMusMuc1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Mus musculus	yes	haplotype
+GCA_949319135.1	fSquCep2.1	PRJEB59952	GCA_949319155.1	fSquCep2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Squalius cephalus	yes	haplotype
+GCA_949357685.1	fGobGob1.1	PRJEB59786	GCA_949357705.1	fGobGob1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Gobio gobio	yes	haplotype
+GCA_949357725.1	fHypImm3.1	PRJEB58244	GCA_949358355.1	fHypImm3.1 alternate haplotype	alternate-pseudohaplotype	Contig	Hyperoplus immaculatus	yes	haplotype
+GCA_949606895.1	fNotRos5.1	PRJEB59163	GCA_949606865.1	fNotRos5.1 alternate haplotype	alternate-pseudohaplotype	Contig	Notothenia rossii	yes	haplotype
+GCA_949628215.1	bGulAri2.1	PRJEB57282	GCA_949628205.1	bGulAri2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Phalacrocorax aristotelis	yes	haplotype
+GCA_949748355.1	fMelGel1.1	PRJEB59776	GCA_949748265.1	fMelGel1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Melanostigma gelatinosum	yes	haplotype
+GCA_949752795.1	mHypAmp2.1	PRJEB60010	GCA_949752845.1	mHypAmp2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Hyperoodon ampullatus	yes	haplotype
+GCA_949987555.1	fBorAnt1.1	PRJEB60198	GCA_949987545.1	fBorAnt1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Borostomias antarcticus	yes	haplotype
+GCA_949987585.1	mPipPyg2.hap1.2	PRJEB61581	GCA_949987585.2	mPipPyg2.hap1.2	haploid	Chromosome	Pipistrellus pygmaeus	no	same record (version bump or GCA/GCF pair)
+GCA_949987585.1	mPipPyg2.hap1.2	PRJEB61049	GCA_949987765.2	mPipPyg2.hap2.2	haploid	Scaffold	Pipistrellus pygmaeus	yes	haplotype
+GCA_949987615.1	fPolPol2.1	PRJEB60645	GCA_949987605.1	fPolPol2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Pollachius pollachius	yes	haplotype
+GCA_949987685.1	fAmmMar1.1	PRJEB60704	GCA_950004245.1	fAmmMar1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Ammodytes marinus	yes	haplotype
+GCA_951216825.1	fEleAnt2.1	PRJEB60649	GCA_951214905.1	fEleAnt2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Electrona antarctica	yes	haplotype
+GCA_951394365.1	bTetUro1.1	PRJEB57676	GCA_951394355.1	bTetUro1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Tetrao urogallus	yes	haplotype
+GCA_951394435.1	mSteCoe1.1	PRJEB60665	GCA_951394445.1	mSteCoe1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Stenella coeruleoalba	yes	haplotype
+GCA_951640355.1	mEptNil1.1	PRJEB61925	GCA_951640545.1	mEptNil1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Cnephaeus nilssonii	yes	haplotype
+GCA_951799395.1	fArgSil1.1	PRJEB59966	GCA_951799415.1	fArgSil1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Argentina silus	yes	haplotype
+GCA_951799975.1	fGobNig1.1	PRJEB61917	GCA_951799965.1	fGobNig1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Gobius niger	yes	haplotype
+GCA_951802725.1	fRutRut2.1	PRJEB61621	GCA_951802655.1	fRutRut2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Rutilus rutilus	yes	haplotype
+GCA_951804945.1	rPodCre2.1	PRJEB61854	GCA_951804955.1	rPodCre2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Podarcis cretensis	yes	haplotype
+GCA_960531495.1	fZeuFab8.1	PRJEB64533	GCA_960531495.2	fZeuFab8.2	haploid	Chromosome	Zeus faber	no	same record (version bump or GCA/GCF pair)
+GCA_960531495.1	fZeuFab8.1	PRJEB63619	GCA_960530785.2	fZeuFab8.2 alternate haplotype	alternate-pseudohaplotype	Contig	Zeus faber	yes	haplotype
+GCA_963082525.1	bNesMay2.1	PRJEB64092	GCA_963082445.1	bNesMay2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Nesoenas mayeri	yes	haplotype
+GCA_963082875.1	kaCorEumy4.1	PRJEB59956	GCA_963082865.1	kaCorEumy4.1 alternate haplotype	alternate-pseudohaplotype	Contig	Corella eumyota	yes	haplotype
+GCA_963210335.1	bFalPun1.1	PRJEB61047	GCA_963210275.1	bFalPun1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Falco punctatus	yes	haplotype
+GCA_963264785.1	bPsiEch3.1	PRJEB64768	GCA_963243765.1	bPsiEch3.1 alternate haplotype	alternate-pseudohaplotype	Contig	Psittacula echo	yes	haplotype
+GCA_963280865.1	fGymBra2.1	PRJEB64710	GCA_963281105.1	fGymBra2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Gymnoscopelus braueri	yes	haplotype
+GCA_963383615.1	fLipPho2.1	PRJEB65340	GCA_963383615.2	fLipPho2.2	haploid	Chromosome	Lipophrys pholis	no	same record (version bump or GCA/GCF pair)
+GCA_963383615.1	fLipPho2.1	PRJEB64943	GCA_963383635.2	fLipPho2.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Lipophrys pholis	yes	haplotype
+GCA_963383645.1	mMusAve1.1	PRJEB64959	GCA_963383665.1	mMusAve1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Muscardinus avellanarius	yes	haplotype
+GCA_963422515.1	fBleOce1.1	PRJEB65187	GCA_963422475.1	fBleOce1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Blennius ocellaris	yes	haplotype
+GCA_963454915.1	fGymMic1.1	PRJEB64939	GCA_963454925.1	fGymMic1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Gymnoscopelus microlampas	yes	haplotype
+GCA_963455305.1	mPleAur1.1	PRJEB65183	GCA_963455325.1	mPleAur1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Plecotus auritus	yes	haplotype
+GCA_963455335.1	mMarMar1.1	PRJEB65269	GCA_963455355.1	mMarMar1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Martes martes	yes	haplotype
+GCA_963457635.1	fMicVar1.1	PRJEB64068	GCA_963457655.1	fMicVar1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Microchirus variegatus	yes	haplotype
+GCA_963457725.1	fSprSpr1.1	PRJEB65263	GCA_963457685.1	fSprSpr1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sprattus sprattus	yes	haplotype
+GCA_963513975.1	bFriCoe1.1	PRJEB61919	GCA_963513985.1	bFriCoe1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Fringilla coelebs	yes	haplotype
+GCA_963514005.1	sRajBra1.1	PRJEB61690	GCA_963513955.1	sRajBra1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Raja brachyura	yes	haplotype
+GCA_963514085.1	fCheLab1.1	PRJEB63499	GCA_963514105.1	fCheLab1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Chelon labrosus	yes	haplotype
+GCA_963514095.1	fEutGur1.1	PRJEB64070	GCA_963514115.1	fEutGur1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Eutrigla gurnardus	yes	haplotype
+GCA_963675345.1	kaTriClin1.2	PRJEB69604	GCA_963675345.2	kaTriClin1.2	haploid	Chromosome	Trididemnum clinides	no	same record (version bump or GCA/GCF pair)
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963675475.2	kaTriClin1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Trididemnum clinides	yes	haplotype
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963923955.1	kaTriClin1.Gammaproteobacteria_1.1	haploid	Complete Genome	Gammaproteobacteria bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963923945.1	kaTriClin1.Alphaproteobacteria_1.1	haploid	Complete Genome	Alphaproteobacteria bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921345.3	kaTriClin1.Rhizobiaceae_1.3	haploid	Chromosome	Rhizobiaceae bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921355.3	kaTriClin1.Thalassobaculaceae_1.3	haploid	Chromosome	Thalassobaculaceae bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921275.4	kaTriClin1.Hormoscilla_sp_1.5	haploid	Chromosome	uncultured Hormoscilla sp.	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921265.3	kaTriClin1.Kordiimonas_sp_1.3	haploid	Chromosome	Kordiimonas sp.	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921255.3	kaTriClin1.Paracoccaceae_1.3	haploid	Contig	Paracoccaceae bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921305.4	kaTriClin1.Rhodospirillaceae_1.5	haploid	Contig	Rhodospirillaceae bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921365.3	kaTriClin1.Spirochaetota_1.4	haploid	Contig	Spirochaetota bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921285.3	kaTriClin1.Pseudomonadales_1.3	haploid	Contig	Pseudomonadales bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921245.4	kaTriClin1.Rhodospirillales_1.5	haploid	Contig	Rhodospirillales bacterium	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921295.4	kaTriClin1.Prochloron_didemni_1.5	haploid	Contig	Prochloron didemni	no	different species
+GCA_963675345.1	kaTriClin1.2	PRJEB66758	GCA_963921335.3	kaTriClin1.Halieaceae_1.3	haploid	Contig	Halieaceae bacterium	no	different species
+GCA_963691815.1	fEchVip8.1	PRJEB69498	GCA_963691805.1	fEchVip8.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Echiichthys vipera	yes	haplotype
+GCA_963854745.1	fScoMax1.1	PRJEB69510	GCA_963854755.1	fScoMax1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Scophthalmus maximus	yes	haplotype
+GCA_963921795.1	fNanAch1.1	PRJEB69508	GCA_963921835.1	fNanAch1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Nannobrachium achirus	yes	haplotype
+GCA_963924005.1	fProBol1.1	PRJEB66017	GCA_963923985.1	fProBol1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Protomyctophum bolini	yes	haplotype
+GCA_963924515.1	mVesMur1.hap1.2	PRJEB72086	GCA_963924515.2	mVesMur1.hap1.2	haploid	Chromosome	Vespertilio murinus	no	same record (version bump or GCA/GCF pair)
+GCA_963924515.1	mVesMur1.hap1.2	PRJEB71534	GCA_963924695.2	mVesMur1.hap2.2	haploid	Scaffold	Vespertilio murinus	yes	haplotype
+GCA_963924565.1	kaAscAspe10.2	PRJEB72075	GCA_963924565.2	kaAscAspe10.2	haploid	Chromosome	Ascidiella aspersa	no	same record (version bump or GCA/GCF pair)
+GCA_963924565.1	kaAscAspe10.2	PRJEB70943	GCA_963924595.2	kaAscAspe10.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Ascidiella aspersa	yes	haplotype
+GCA_963924665.1	mMicMin1.1	PRJEB71536	GCA_963924645.1	mMicMin1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Micromys minutus	yes	haplotype
+GCA_963932225.1	bLarFus1.hap1.2	PRJEB72328	GCA_963932225.2	bLarFus1.hap1.2	haploid	Chromosome	Larus fuscus	no	same record (version bump or GCA/GCF pair)
+GCA_963932225.1	bLarFus1.hap1.2	PRJEB71570	GCA_963932325.2	bLarFus1.hap2.2	haploid	Chromosome	Larus fuscus	yes	haplotype
+GCA_963969265.1	fRhaChi2.1	PRJEB72382	GCA_963969275.1	fRhaChi2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Rhamphochromis sp. 'chilingali'	yes	haplotype
+GCA_963969265.1	fRhaChi2.1	taxon:454631	GCA_049997595.1	fRhaChi2.0	haploid	Contig	Rhamphochromis sp. 'chilingali'	no	not a haplotype (legacy/unrelated assembly)
+GCA_963971535.1	fNotCoa1.1	PRJEB70398	GCA_963971485.1	fNotCoa1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Notolepis coatsorum	yes	haplotype
+GCA_963989245.1	fNanAnt1.1	PRJEB64098	GCA_963989255.1	fNanAnt1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Nansenia antarctica	yes	haplotype
+GCA_963989345.1	bClaHye2.1	PRJEB68290	GCA_963989315.1	bClaHye2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Clangula hyemalis	yes	haplotype
+GCA_963993115.1	fAbrBra2.1	PRJEB71619	GCA_963993125.1	fAbrBra2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Abramis brama	yes	haplotype
+GCA_964030765.1	fMicPou1.1	PRJEB70737	GCA_964030755.1	fMicPou1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Micromesistius poutassou	yes	haplotype
+GCA_964034855.1	bAnsBra1.1	PRJEB68284	GCA_964034845.1	bAnsBra1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Anser brachyrhynchus	yes	haplotype
+GCA_964035555.1	bNetRuf1.1	PRJEB71875	GCA_964035535.1	bNetRuf1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Netta rufina	yes	haplotype
+GCA_964059595.1	bBucCla1.1	PRJEB68286	GCA_964059605.1	bBucCla1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Bucephala clangula	yes	haplotype
+GCA_964094495.2	mMyoMys1.hap1.2	PRJEB76004	GCA_964094495.3	mMyoMys1.hap1.2	haploid	Chromosome	Myotis mystacinus	no	same record (version bump or GCA/GCF pair)
+GCA_964094495.2	mMyoMys1.hap1.2	PRJEB73910	GCA_964195625.1	mMyoMys1.hap2.1	haploid	Chromosome	Myotis mystacinus	yes	haplotype
+GCA_964106545.1	mNeoVis2.hap1.1	PRJEB74153	GCA_964106205.1	mNeoVis2.hap2.1	haploid	Chromosome	Neogale vison	yes	haplotype
+GCA_964106645.2	rPodPit1.hap1.2	PRJEB76014	GCA_964106645.3	rPodPit1.hap1.3	haploid	Chromosome	Podarcis pityusensis	no	same record (version bump or GCA/GCF pair)
+GCA_964106645.2	rPodPit1.hap1.2	PRJEB76014	GCF_964106645.1	rPodPit1.hap1.2	haploid	Chromosome	Podarcis pityusensis	no	same record (version bump or GCA/GCF pair)
+GCA_964106645.2	rPodPit1.hap1.2	PRJEB73697	GCA_964106635.3	rPodPit1.hap2.3	haploid	Chromosome	Podarcis pityusensis	yes	haplotype
+GCA_964106825.2	mVulVul1.hap1.2	PRJEB74591	GCA_964106925.2	mVulVul1.hap2.2	haploid	Chromosome	Vulpes vulpes	yes	haplotype
+GCA_964106855.1	bGruGru1.hap1.1	PRJEB73916	GCA_964059345.1	bGruGru1.hap2.1	haploid	Scaffold	Grus grus	yes	haplotype
+GCA_964106895.1	bNumArq3.hap1.1	PRJEB71566	GCA_964059295.1	bNumArq3.hap2.1	haploid	Scaffold	Numenius arquata	yes	haplotype
+GCA_964106915.2	rPodGai1.hap1.2	PRJEB76108	GCF_964106915.1	rPodGai1.hap1.2	haploid	Chromosome	Podarcis gaigeae	no	same record (version bump or GCA/GCF pair)
+GCA_964106915.2	rPodGai1.hap1.2	PRJEB73729	GCA_964106785.1	rPodGai1.hap2.1	haploid	Chromosome	Podarcis gaigeae	yes	haplotype
+GCA_964146895.2	mMinSch1.hap1.2	PRJEB76208	GCF_964146895.1	mMinSch1.hap1.2	haploid	Chromosome	Miniopterus schreibersii	no	same record (version bump or GCA/GCF pair)
+GCA_964146895.2	mMinSch1.hap1.2	PRJEB74978	GCA_964145185.2	mMinSch1.hap2.2	haploid	Scaffold	Miniopterus schreibersii	yes	haplotype
+GCA_964165515.1	mMesBid2.hap1.1	PRJEB73687	GCA_964148845.1	mMesBid2.hap2.1	haploid	Chromosome	Mesoplodon bidens	yes	haplotype
+GCA_964187855.1	kmMyxGlut1.1	PRJEB69502	GCA_964187825.1	kmMyxGlut1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Myxine glutinosa	yes	haplotype
+GCA_964188175.1	rPodSic1.hap1.1	PRJEB75874	GCA_964188395.1	rPodSic1.hap2.1	haploid	Scaffold	Podarcis siculus	yes	haplotype
+GCA_964188305.1	rPodBoc1.hap1.1	PRJEB76351	GCA_964188325.1	rPodBoc1.hap2.1	haploid	Chromosome	Podarcis bocagei	yes	haplotype
+GCA_964188315.1	rPodMur119.hap1.1	PRJEB75878	GCA_964188365.1	rPodMur119.hap2.1	haploid	Scaffold	Podarcis muralis	yes	haplotype
+GCA_964188345.1	bAnaPla2.hap1.1	PRJEB74597	GCA_964188335.1	bAnaPla2.hap2.1	haploid	Scaffold	Anas platyrhynchos	yes	haplotype
+GCA_964188355.1	bButBut1.hap1.1	PRJEB74952	GCA_964188375.1	bButBut1.hap2.1	haploid	Scaffold	Buteo buteo	yes	haplotype
+GCA_964188405.1	fProPar1.1	PRJEB63436	GCA_964188415.1	fProPar1.1 alternate haplotype	alternate-pseudohaplotype	Chromosome	Protomyctophum parallelum	yes	haplotype
+GCA_964194105.1	mSpeCit3.1	PRJEB73447	GCA_964194095.1	mSpeCit3.1 alternate haplotype	alternate-pseudohaplotype	Contig	Spermophilus citellus	yes	haplotype
+GCA_964194135.1	mTalEur1.hap1.1	PRJEB71540	GCA_964194205.1	mTalEur1.hap2.1	haploid	Scaffold	Talpa europaea	yes	haplotype
+GCA_964194155.1	sCetMax3.hap1.1	PRJEB75718	GCA_964194165.1	sCetMax3.hap2.1	haploid	Scaffold	Cetorhinus maximus	yes	haplotype
+GCA_964194185.1	mRhiHip2.hap1.1	PRJEB75441	GCA_964194215.2	mRhiHip2.hap2.2	haploid	Chromosome	Rhinolophus hipposideros	yes	haplotype
+GCA_964194415.1	rVipBer3.hap1.1	PRJEB73681	GCA_964194405.1	rVipBer3.hap2.1	haploid	Scaffold	Vipera berus	yes	haplotype
+GCA_964195595.2	bCalBor7.hap1.2	PRJEB77030	GCF_964195595.1	bCalBor7.hap1.2	haploid	Chromosome	Calonectris borealis	no	same record (version bump or GCA/GCF pair)
+GCA_964195595.2	bCalBor7.hap1.2	PRJEB75561	GCA_964196065.2	bCalBor7.hap2.2	haploid	Chromosome	Calonectris borealis	yes	haplotype
+GCA_964197995.1	fScaEry2.hap1.1	PRJEB77366	GCA_964197995.2	fScaEry2.hap1.2	haploid	Chromosome	Scardinius erythrophthalmus	no	same record (version bump or GCA/GCF pair)
+GCA_964197995.1	fScaEry2.hap1.1	PRJEB75416	GCA_964198005.2	fScaEry2.hap2.2	haploid	Scaffold	Scardinius erythrophthalmus	yes	haplotype
+GCA_964198595.1	kcLamFluv1.1	PRJEB68292	GCA_964198585.1	kcLamFluv1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Lampetra fluviatilis	yes	haplotype
+GCA_964199755.1	bLarMic1.1	PRJEB77562	GCA_964199755.2	bLarMic1.hap1.2	haploid	Chromosome	Larus michahellis	no	same record (version bump or GCA/GCF pair)
+GCA_964199755.1	bLarMic1.1	PRJEB76381	GCA_964199725.2	bLarMic1.hap2.2	haploid	Chromosome	Larus michahellis	yes	haplotype
+GCA_964204655.1	aTriCri1.1	PRJEB75439	GCA_964204665.1	aTriCri1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Triturus cristatus	yes	haplotype
+GCA_964204865.1	kaStyClav1.hap1.2	PRJEB78414	GCA_964204865.2	kaStyClav1.hap1.2	haploid	Chromosome	Styela clava	no	same record (version bump or GCA/GCF pair)
+GCA_964204865.1	kaStyClav1.hap1.2	PRJEB74589	GCA_964204955.2	kaStyClav1.hap2.2	haploid	Scaffold	Styela clava	yes	haplotype
+GCA_964205295.1	aBomVar4.paternal.1	PRJEB74356	GCA_964205305.1	aBomVar4.maternal.1	haploid	Chromosome	Bombina variegata	yes	haplotype
+GCA_964211825.1	bAytFer1.hap1.1	PRJEB73425	GCA_964211795.1	bAytFer1.hap2.1	haploid	Scaffold	Aythya ferina	yes	haplotype
+GCA_964211835.1	bAnsAns1.hap1.1	PRJEB73445	GCA_964211785.1	bAnsAns1.hap2.1	haploid	Chromosome	Anser anser	yes	haplotype
+GCA_964212035.2	mMyoNat1.hap1.2	PRJEB78592	GCF_964212035.1	mMyoNat1.hap1.2	haploid	Chromosome	Myotis nattereri	no	same record (version bump or GCA/GCF pair)
+GCA_964212035.2	mMyoNat1.hap1.2	PRJEB77440	GCA_964212025.2	mMyoNat1.hap2.2	haploid	Scaffold	Myotis nattereri	yes	haplotype
+GCA_964213995.1	sMusAst1.hap1.1	PRJEB75876	GCA_964214025.1	sMusAst1.hap2.1	haploid	Scaffold	Mustelus asterias	yes	haplotype
+GCA_964234715.1	rPodMel1.hap1.1	PRJEB76775	GCA_964234825.1	rPodMel1.hap2.1	haploid	Chromosome	Podarcis melisellensis	yes	haplotype
+GCA_964237585.1	bGalChl1.hap1.1	PRJEB74708	GCA_964237395.1	bGalChl1.hap2.1	haploid	Scaffold	Gallinula chloropus	yes	haplotype
+GCA_964252035.1	rPodErh1.hap1.1	PRJEB79339	GCA_964252035.2	rPodErh1.hap1.2	haploid	Chromosome	Podarcis erhardii	no	same record (version bump or GCA/GCF pair)
+GCA_964252035.1	rPodErh1.hap1.1	PRJEB78688	GCA_964251985.2	rPodErh1.hap2.2	haploid	Scaffold	Podarcis erhardii	yes	haplotype
+GCA_964261635.1	aLisHel1.1	PRJEB79500	GCA_964261635.2	aLisHel1.2	haploid	Chromosome	Lissotriton helveticus	no	same record (version bump or GCA/GCF pair)
+GCA_964261635.1	aLisHel1.1	PRJEB69288	GCA_964258895.1	aLisHel1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Lissotriton helveticus	yes	haplotype
+GCA_964263255.1	aLisVul1.2	PRJEB79654	GCA_964263255.2	aLisVul1.2	haploid	Chromosome	Lissotriton vulgaris	no	same record (version bump or GCA/GCF pair)
+GCA_964263255.1	aLisVul1.2	PRJEB69290	GCA_964261385.2	aLisVul1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Lissotriton vulgaris	yes	haplotype
+GCA_964263955.1	fCorLav1.hap1.1	PRJEB74051	GCA_964263835.1	fCorLav1.hap2.1	haploid	Scaffold	Coregonus lavaretus	yes	haplotype
+GCA_964264875.2	mNycLei1.hap1.2	PRJEB78823	GCA_964264895.2	mNycLei1.hap2.2	haploid	Scaffold	Nyctalus leisleri	yes	haplotype
+GCA_964266715.1	fMicKit1.1	PRJEB75977	GCA_964266705.1	fMicKit1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Microstomus kitt	yes	haplotype
+GCA_964270895.1	rPodFil1.hap1.1	PRJEB73695	GCA_964270875.1	rPodFil1.hap2.1	haploid	Scaffold	Podarcis filfolensis	yes	haplotype
+GCA_964270905.1	mLagAcu1.hap1.1	PRJEB77312	GCA_964270935.1	mLagAcu1.hap2.1	haploid	Scaffold	Leucopleurus acutus	yes	haplotype
+GCA_964271855.1	mAcoMin1.4	PRJEB77133	GCA_964271855.5	mAcoMin1.4	haploid	Chromosome	Acomys minous	no	same record (version bump or GCA/GCF pair)
+GCA_964273445.1	bStrDea1.hap1.1	PRJEB73918	GCA_964273585.1	bStrDea1.hap2.1	haploid	Chromosome	Streptopelia decaocto	yes	haplotype
+GCA_964273705.1	rNatHel1.hap1.1	PRJEB78963	GCA_964273795.1	rNatHel1.hap2.1	haploid	Scaffold	Natrix helvetica	yes	haplotype
+GCA_964276395.1	fGasAcu3.hap1.1	PRJEB62003	GCA_964276385.1	fGasAcu3.hap2.1	haploid	Scaffold	Gasterosteus aculeatus	yes	haplotype
+GCA_964289735.1	bPhaAeh10.maternal.1	PRJEB79621	GCA_964289755.1	bPhaAeh10.paternal.1	haploid	Scaffold	Phaethon aethereus	yes	haplotype
+GCA_964339955.1	mPipHan1.5	PRJEB77246	GCA_964339955.5	mPipHan1.5	haploid	Chromosome	Pipistrellus hanaki	no	same record (version bump or GCA/GCF pair)
+GCA_964341445.1	mMesMir1.hap1.1	PRJEB82817	GCA_964341445.2	mMesMir1.hap1.2	haploid	Chromosome	Mesoplodon mirus	no	same record (version bump or GCA/GCF pair)
+GCA_964341445.1	mMesMir1.hap1.1	PRJEB79281	GCA_964341485.2	mMesMir1.hap2.2	haploid	Scaffold	Mesoplodon mirus	yes	haplotype
+GCA_964374135.1	mGraGri1.hap1.1	PRJEB75720	GCA_964374185.1	mGraGri1.hap2.1	haploid	Scaffold	Grampus griseus	yes	haplotype
+GCA_964374335.1	fAstCal68.1	taxon:8154	GCA_964374285.1	fAstCal68.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Astatotilapia calliptera	yes	haplotype
+GCA_964417175.1	bLarArg3.hap1.1	PRJEB75661	GCA_964417125.1	bLarArg3.hap2.1	haploid	Chromosome	Larus argentatus	yes	haplotype
+GCA_964638095.1	fPorCra3.hap1.1	PRJEB74601	GCA_964638665.1	fPorCra3.hap2.1	haploid	Chromosome	Poromitra crassiceps	yes	haplotype
+GCA_964656225.1	mPipNat1.hap1.2	PRJEB83377	GCA_964656225.2	mPipNat1.hap1.2	haploid	Chromosome	Pipistrellus nathusii	no	same record (version bump or GCA/GCF pair)
+GCA_964656225.1	mPipNat1.hap1.2	PRJEB81652	GCA_964656075.2	mPipNat1.hap2.2	haploid	Scaffold	Pipistrellus nathusii	yes	haplotype
+GCA_964656455.1	mHalGry1.hap1.1	PRJEB81373	GCA_964656465.1	mHalGry1.hap2.1	haploid	Scaffold	Halichoerus grypus	yes	haplotype
+GCA_964662115.1	mMusNiv2.hap1.1	PRJEB80975	GCA_964662095.1	mMusNiv2.hap2.1	haploid	Scaffold	Mustela nivalis	yes	haplotype
+GCA_965112155.1	rPodLio1.hap1.1	PRJEB73727	GCA_965178375.1	rPodLio1.hap2.1	haploid	Scaffold	Podarcis liolepis	yes	haplotype
+GCA_965113295.1	fLeuLeu2.hap1.1	PRJEB73936	GCA_965113325.1	fLeuLeu2.hap2.1	haploid	Chromosome	Leuciscus leuciscus	yes	haplotype
+GCA_965113315.1	rPodVau1.hap1.1	PRJEB77310	GCA_965113305.1	rPodVau1.hap2.1	haploid	Chromosome	Podarcis vaucheri	yes	haplotype
+GCA_965115925.1	mMyoEma1.hap1.2	PRJEB85111	GCA_965115925.2	mMyoEma1.hap1.2	haploid	Chromosome	Myotis emarginatus	no	same record (version bump or GCA/GCF pair)
+GCA_965115925.1	mMyoEma1.hap1.2	PRJEB81650	GCA_965115945.2	mMyoEma1.hap2.2	haploid	Chromosome	Myotis emarginatus	yes	haplotype
+GCA_965119305.1	aPelLes1.hap1.1	PRJEB80341	GCA_965119315.1	aPelLes1.hap2.1	haploid	Scaffold	Pelophylax lessonae	yes	haplotype
+GCA_965140235.1	rCarCar1.hap1	PRJNA1212178	GCA_965140275.1	rCarCar1.hap2	haploid	Chromosome	Caretta caretta	yes	haplotype
+GCA_965140245.1	bAthNoc1.hap1.1	PRJEB74980	GCA_965140185.1	bAthNoc1.hap2.1	haploid	Scaffold	Athene noctua	yes	haplotype
+GCA_965140285.1	rLepKem1.hap1	PRJNA1212180	GCA_965140265.1	rLepKem1.hap2	haploid	Chromosome	Lepidochelys kempii	yes	haplotype
+GCA_965140285.1	rLepKem1.hap1	PRJNA1212180	GCF_965140265.1	rLepKem1.hap2	haploid	Chromosome	Lepidochelys kempii	no	RefSeq mirror of a kept GenBank accession
+GCA_965140295.1	rLepOli2.hap1	PRJNA1212179	GCA_965140255.1	rLepOli2.hap2	haploid	Chromosome	Lepidochelys olivacea	yes	haplotype
+GCA_965140915.1	bAytMar2.hap1.1	PRJEB78816	GCA_965140925.1	bAytMar2.hap2.1	haploid	Scaffold	Aythya marila	yes	haplotype
+GCA_965151615.1	bCygCol1.1	PRJEB65211	GCA_965151595.1	bCygCol1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Cygnus columbianus	yes	haplotype
+GCA_965152235.1	rEreImb1.hap1	PRJNA1212183	GCA_965152285.1	rEreImb1.hap2	haploid	Chromosome	Eretmochelys imbricata	yes	haplotype
+GCA_965152275.1	rNatDep2.hap1	PRJNA1212185	GCA_965152195.1	rNatDep2.hap2	haploid	Chromosome	Natator depressus	yes	haplotype
+GCA_965153285.1	rPodTil1.hap1.1	PRJEB76520	GCA_965153305.2	rPodTil1.hap2.2	haploid	Chromosome	Podarcis tiliguerta	yes	haplotype
+GCA_965178545.1	bColMon1.hap1.1	PRJEB78336	GCA_965178535.1	bColMon1.hap2.1	haploid	Chromosome	Coloeus monedula	yes	haplotype
+GCA_965183815.1	bPlaLeu2.hap1.1	PRJEB70851	GCA_965183785.1	bPlaLeu2.hap2.1	haploid	Scaffold	Platalea leucorodia	yes	haplotype
+GCA_965194805.1	mBalBor1.hap1.1	PRJEB76369	GCA_965194725.1	mBalBor1.hap2.1	haploid	Scaffold	Balaenoptera borealis	yes	haplotype
+GCA_965194825.1	mBalPhy2.hap1.1	PRJEB76339	GCA_965194765.1	mBalPhy2.hap2.1	haploid	Scaffold	Balaenoptera physalus	yes	haplotype
+GCA_965202585.1	ktThaDemo2.hap1.1	PRJEB83473	GCA_965202575.1	ktThaDemo2.hap2.1	haploid	Scaffold	Thalia democratica	yes	haplotype
+GCA_965226115.1	fAulStu2.1	PRJEB72479	GCA_965226735.1	fAulStu2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Aulonocara stuartgranti	yes	haplotype
+GCA_965226575.1	fPagPag1.hap1.1	PRJEB79781	GCA_965225695.1	fPagPag1.hap2.1	haploid	Scaffold	Pagrus pagrus	yes	haplotype
+GCA_965231255.1	bVanVan1.hap1.1	PRJEB73906	GCA_965231265.1	bVanVan1.hap2.1	haploid	Scaffold	Vanellus vanellus	yes	haplotype
+GCA_965231275.1	bZosLat1.hap1.1	PRJEB80977	GCA_965231245.1	bZosLat1.hap2.1	haploid	Chromosome	Zosterops lateralis	yes	haplotype
+GCA_965231335.1	bBraCan1.1	PRJEB75627	GCA_965231325.1	bBraCan1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Branta canadensis	yes	haplotype
+GCF_003369695.1	UOA_Brahman_1	PRJNA432857	GCA_003369685.2	UOA_Angus_1	haploid	Chromosome	Bos indicus x Bos taurus	no	not a haplotype (legacy/unrelated assembly)
+GCF_003369695.1	UOA_Brahman_1	PRJNA432857	GCA_003369695.2	UOA_Brahman_1	alternate-pseudohaplotype	Chromosome	Bos indicus x Bos taurus	no	same record (version bump or GCA/GCF pair)
+GCF_003957555.1	bCalAnn1_v1.p	PRJNA489139	GCA_003957555.2	bCalAnn1_v1.p	haploid	Chromosome	Calypte anna	no	same record (version bump or GCA/GCF pair)
+GCF_003957555.1	bCalAnn1_v1.p	PRJNA510144	GCA_003957575.1	bCalAnn1_v1.h	alternate-pseudohaplotype	Scaffold	Calypte anna	yes	haplotype
+GCF_004027225.2	bStrHab1.2.pri	PRJNA510145	GCA_004011185.1	bStrHab1_v1.h	alternate-pseudohaplotype	Scaffold	Strigops habroptila	yes	haplotype
+GCF_004115215.2	mOrnAna1.pri.v4	PRJNA489114	GCA_004115215.4	mOrnAna1.pri.v4	haploid	Chromosome	Ornithorhynchus anatinus	no	same record (version bump or GCA/GCF pair)
+GCF_004115215.2	mOrnAna1.pri.v4	PRJNA513296	GCA_004115175.2	mOrnAna1.alt.v3	alternate-pseudohaplotype	Scaffold	Ornithorhynchus anatinus	yes	haplotype
+GCF_004115265.2	mRhiFer1_v1.p	PRJNA489106	GCA_004115265.3	mRhiFer1_v1.p	haploid	Chromosome	Rhinolophus ferrumequinum	no	same record (version bump or GCA/GCF pair)
+GCF_004115265.2	mRhiFer1_v1.p	PRJNA526698	GCA_014108255.1	mRhiFer1.p	haploid	Scaffold	Rhinolophus ferrumequinum	no	not a haplotype (legacy/unrelated assembly)
+GCF_004115265.2	mRhiFer1_v1.p	PRJNA526698	GCA_004115295.1	mRhiFer1_v1.h	alternate-pseudohaplotype	Scaffold	Rhinolophus ferrumequinum	yes	haplotype
+GCF_004126475.2	mPhyDis1.pri.v3	PRJNA489141	GCA_004126475.3	mPhyDis1.pri.v3	haploid	Chromosome	Phyllostomus discolor	no	same record (version bump or GCA/GCF pair)
+GCF_004126475.2	mPhyDis1.pri.v3	PRJNA521246	GCA_004115245.2	mPhyDis1.alti.v3	alternate-pseudohaplotype	Scaffold	Phyllostomus discolor	yes	haplotype
+GCF_007364275.1	fArcCen1	PRJNA489129	GCA_007364275.2	fArcCen1	haploid	Chromosome	Archocentrus centrarchus	no	same record (version bump or GCA/GCF pair)
+GCF_007364275.1	fArcCen1	PRJNA533105	GCA_007364235.1	fArcCen1_v1.h	alternate-pseudohaplotype	Scaffold	Archocentrus centrarchus	yes	haplotype
+GCF_007399415.2	rGopEvg1_v1.p	PRJNA489103	GCA_007399415.1	rGopEvg1_v1.p	haploid	Chromosome	Gopherus evgoodei	no	same record (version bump or GCA/GCF pair)
+GCF_007399415.2	rGopEvg1_v1.p	PRJNA533104	GCA_007399395.1	rGopEvg1_v1.alt	alternate-pseudohaplotype	Contig	Gopherus evgoodei	yes	haplotype
+GCF_007474595.2	mLynCan4.pri.v2	PRJNA533103	GCA_007474575.2	mLynCan4.alt.v2	alternate-pseudohaplotype	Scaffold	Lynx canadensis	yes	haplotype
+GCF_008692025.1	mPhoSin1.pri	PRJNA560233	GCA_008692045.1	mPhoSin1.alt	alternate-pseudohaplotype	Scaffold	Phocoena sinus	yes	haplotype
+GCF_009650955.1	bCorMon1.pri	PRJNA561795	GCA_009651025.1	bCorMon1.alt	alternate-pseudohaplotype	Contig	Corvus moneduloides	yes	haplotype
+GCF_009762305.2	mZalCal1.pri.v2	PRJNA561800	GCA_009762295.2	mZalCal1.alt.v2	alternate-pseudohaplotype	Contig	Zalophus californianus	yes	haplotype
+GCF_009762535.1	fNotCel1.pri	PRJNA562225	GCA_009762545.1	fNotCel1.alt	alternate-pseudohaplotype	Contig	Notolabrus celidotus	yes	haplotype
+GCF_009764475.1	sPriPec2.1.pri	PRJNA562009	GCA_009764475.2	sPriPec2.1.pri	haploid	Chromosome	Pristis pectinata	no	same record (version bump or GCA/GCF pair)
+GCF_009764475.1	sPriPec2.1.pri	PRJNA562240	GCA_009764485.1	sPriPec2.alt	alternate-pseudohaplotype	Contig	Pristis pectinata	yes	haplotype
+GCF_009764565.3	rDerCor1.pri.v4	PRJNA561993	GCA_009764565.4	rDerCor1.pri.v4	haploid	Chromosome	Dermochelys coriacea	no	same record (version bump or GCA/GCF pair)
+GCF_009764565.3	rDerCor1.pri.v4	PRJNA562206	GCA_009762595.2	rDerCor1.alt.v2	alternate-pseudohaplotype	Scaffold	Dermochelys coriacea	yes	haplotype
+GCF_009769535.1	rThaEle1.pri	PRJNA562247	GCA_009769695.1	rThaEle1.alt	alternate-pseudohaplotype	Scaffold	Thamnophis elegans	yes	haplotype
+GCF_009769545.1	fCycLum1.pri	PRJNA562201	GCA_009769515.1	fCycLum1.alt	alternate-pseudohaplotype	Contig	Cyclopterus lumpus	yes	haplotype
+GCF_009769625.2	bCygOlo1.pri.v2	PRJNA562205	GCA_009769485.2	bCygOlo1.alt.v2	alternate-pseudohaplotype	Scaffold	Cygnus olor	yes	haplotype
+GCF_009819535.1	rLacAgi1.pri	PRJNA562214	GCA_009819545.1	rLacAgi1.alt	alternate-pseudohaplotype	Scaffold	Lacerta agilis	yes	haplotype
+GCF_009819655.1	bSylAtr1.pri	PRJNA560235	GCA_009819715.1	bSylAtr1.alt	alternate-pseudohaplotype	Scaffold	Sylvia atricapilla	yes	haplotype
+GCF_009819705.1	fHipHip1.pri	PRJNA562210	GCA_009819745.1	fHipHip1.alt	alternate-pseudohaplotype	Scaffold	Hippoglossus hippoglossus	yes	haplotype
+GCF_009819795.1	bAytFul2.pri	PRJNA562180	GCA_009819845.1	bAytFul2.alt	alternate-pseudohaplotype	Scaffold	Aythya fuligula	yes	haplotype
+GCF_009819885.2	bCatUst1.pri.v2	PRJNA562193	GCA_009819505.2	bCatUst1.alt.v2	alternate-pseudohaplotype	Scaffold	Catharus ustulatus	yes	haplotype
+GCF_009829125.3	fPerMag1.2.pri	PRJNA562229	GCA_009829135.1	fPerMag1.alt	alternate-pseudohaplotype	Scaffold	Periophthalmus magnuspinnatus	yes	haplotype
+GCF_009829145.1	bChiLan1.pri	PRJNA562196	GCA_009829205.1	bChiLan1.alt	alternate-pseudohaplotype	Contig	Chiroxiphia lanceolata	yes	haplotype
+GCF_009829155.1	mMusErm1.Pri	PRJNA562223	GCA_009829165.1	mMusErm1.alt	alternate-pseudohaplotype	Contig	Mustela erminea	yes	haplotype
+GCF_009873245.2	mBalMus1.pri.v3	PRJNA554522	GCA_009873245.3	mBalMus1.pri.v3	haploid	Chromosome	Balaenoptera musculus	no	same record (version bump or GCA/GCF pair)
+GCF_009873245.2	mBalMus1.pri.v3	PRJNA557693	GCA_008658375.2	mBalMus1.alt.v2	alternate-pseudohaplotype	Scaffold	Balaenoptera musculus	yes	haplotype
+GCF_010909765.2	sAmbRad1.1.pri	PRJNA593039	GCA_010909745.1	sAmbRad1.alt	alternate-pseudohaplotype	Scaffold	Amblyraja radiata	yes	haplotype
+GCF_011004845.1	fEsoLuc1.pri	PRJNA562208	GCA_011004835.1	fEsoLuc1.alt	alternate-pseudohaplotype	Scaffold	Esox lucius	yes	haplotype
+GCF_011100635.1	mTriVul1.pri	PRJNA562248	GCA_011100645.1	mTriVul1.alt	alternate-pseudohaplotype	Scaffold	Trichosurus vulpecula	yes	haplotype
+GCF_011762595.1	mTurTru1.mat.Y	PRJNA608726	GCA_011762595.2	mTurTru1.mat.Y	haploid	Chromosome	Tursiops truncatus	no	same record (version bump or GCA/GCF pair)
+GCF_011762595.1	mTurTru1.mat.Y	PRJNA608726	GCF_011762595.2	mTurTru1.mat.Y	haploid	Chromosome	Tursiops truncatus	no	same record (version bump or GCA/GCF pair)
+GCF_011762595.1	mTurTru1.mat.Y	PRJNA562249	GCA_011762515.1	mTurTru1.pat	haploid	Scaffold	Tursiops truncatus	yes	haplotype
+GCF_011762595.1	mTurTru1.mat.Y	PRJNA562249	GCA_011762535.1	mTurTru1.mat	haploid	Scaffold	Tursiops truncatus	yes	haplotype
+GCF_012275295.1	bMelUnd1.mat.Z	PRJNA562220	GCA_012275265.1	bMelUnd1.mat	haploid	Scaffold	Melopsittacus undulatus	yes	haplotype
+GCF_012275295.1	bMelUnd1.mat.Z	PRJNA562220	GCA_012275275.1	bMelUnd1.pat	haploid	Scaffold	Melopsittacus undulatus	yes	haplotype
+GCF_013347855.1	fAngAng1.pri	PRJNA562168	GCA_013347865.1	fAngAng1.alt	alternate-pseudohaplotype	Contig	Anguilla anguilla	yes	haplotype
+GCF_013368585.1	fMegCyp1.pri	PRJNA562216	GCA_013368575.1	fMegCyp1.alt	alternate-pseudohaplotype	Scaffold	Megalops cyprinoides	yes	haplotype
+GCF_013368605.1	bNycGra1.pri	PRJNA562227	GCA_013368595.1	bNycGra1.alt	alternate-pseudohaplotype	Scaffold	Nyctibius grandis	yes	haplotype
+GCF_014108235.1	mMyoMyo1.p	PRJNA628559	GCA_014108235.2	mMyoMyo1.pri	haploid	Chromosome	Myotis myotis	no	same record (version bump or GCA/GCF pair)
+GCF_014108245.1	mPipKuh1.p	PRJNA628567	GCA_014108245.2	mPipKuh1.pri	haploid	Chromosome	Pipistrellus kuhlii	no	same record (version bump or GCA/GCF pair)
+GCF_014108415.1	mMolMol1.p	PRJNA628574	GCA_014108415.2	mMolMol1.pri	haploid	Chromosome	Molossus molossus	no	same record (version bump or GCA/GCF pair)
+GCF_014176215.1	mRouAeg1.p	PRJNA628585	GCA_014176215.2	mRouAeg1.pri	haploid	Chromosome	Rousettus aegyptiacus	no	same record (version bump or GCA/GCF pair)
+GCF_014839835.1	bDryPub1.pri	PRJNA562232	GCA_014839825.1	bDryPub1.alt	alternate-pseudohaplotype	Scaffold	Dryobates pubescens	yes	haplotype
+GCF_015220075.1	bFalRus1.pri	PRJNA562209	GCA_015220155.1	bFalRus1.alt	alternate-pseudohaplotype	Contig	Falco rusticolus	yes	haplotype
+GCF_015220235.1	mChoDid1.pri	PRJNA562198	GCA_015220265.1	mChoDid1.alt	alternate-pseudohaplotype	Scaffold	Choloepus didactylus	yes	haplotype
+GCF_015220715.1	fPygNat1.pri	PRJNA562242	GCA_015220065.1	fPygNat1.alt	alternate-pseudohaplotype	Contig	Pygocentrus nattereri	yes	haplotype
+GCF_015220745.1	fSebUmb1.pri	PRJNA562243	GCA_015220095.1	fSebUmb1.alt	alternate-pseudohaplotype	Scaffold	Sebastes umbrosus	yes	haplotype
+GCF_015220805.1	bPogPus1.pri	PRJNA641122	GCA_015220175.1	bPogPus1.alt	alternate-pseudohaplotype	Scaffold	Pogoniulus pusillus	yes	haplotype
+GCF_015227675.2	mRatBN7.2	PRJNA662962	GCA_015244455.1	mRatBN7.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Rattus norvegicus	yes	haplotype
+GCF_015227805.1	bHirRus1.pri.v3	PRJNA636192	GCA_015227805.3	bHirRus1.pri.v3	haploid	Chromosome	Hirundo rustica	no	same record (version bump or GCA/GCF pair)
+GCF_015227805.1	bHirRus1.pri.v3	PRJNA636192	GCF_015227805.2	bHirRus1.pri.v3	haploid	Chromosome	Hirundo rustica	no	same record (version bump or GCA/GCF pair)
+GCF_015227805.1	bHirRus1.pri.v3	PRJNA641117	GCA_015227815.3	bHirRus1.alt.v3	alternate-pseudohaplotype	Scaffold	Hirundo rustica	yes	haplotype
+GCF_015237465.2	rCheMyd1.pri.v2	PRJNA562195	GCA_015220195.2	rCheMyd1.alt.v2	alternate-pseudohaplotype	Scaffold	Chelonia mydas	yes	haplotype
+GCF_015852505.1	mTacAcu1.pri	PRJNA607289	GCA_015852515.1	mTacAcu1.alt	alternate-pseudohaplotype	Scaffold	Tachyglossus aculeatus	yes	haplotype
+GCF_015852505.1	mTacAcu1.pri	taxon:9261	GCA_015598185.1	mTacAcu1	haploid	Chromosome	Tachyglossus aculeatus	no	not a haplotype (legacy/unrelated assembly)
+GCF_016700215.2	bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ	PRJNA673216	GCA_016699485.1	bGalGal1.mat.broiler.GRCg7b	haploid	Chromosome	Gallus gallus	yes	haplotype
+GCF_016700215.2	bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ	PRJNA673216	GCF_016699485.2	bGalGal1.mat.broiler.GRCg7b	haploid	Chromosome	Gallus gallus	no	RefSeq mirror of a kept GenBank accession
+GCF_017639515.1	sCarCar2.pri	PRJNA562191	GCA_017639455.1	sCarCar2.alt	alternate-pseudohaplotype	Scaffold	Carcharodon carcharias	yes	haplotype
+GCF_017639655.2	bFalNau1.pat	PRJNA702666	GCA_017639655.1	bFalNau1.pat	haploid	Chromosome	Falco naumanni	no	same record (version bump or GCA/GCF pair)
+GCF_017639655.2	bFalNau1.pat	PRJNA715196	GCA_017639645.1	bFalNau1.mat	alternate-pseudohaplotype	Scaffold	Falco naumanni	yes	haplotype
+GCF_017639745.1	fMelBoe1.pri	PRJNA562218	GCA_017639755.1	fMelBoe1.alt	alternate-pseudohaplotype	Scaffold	Melanotaenia boesemani	yes	haplotype
+GCF_017976325.1	fCheRos1.pri	PRJNA562194	GCA_017976315.1	fCheRos1.alt	alternate-pseudohaplotype	Scaffold	Chelmon rostratus	yes	haplotype
+GCF_017976375.1	bCucCan1.pri	PRJNA562200	GCA_017976305.1	bCucCan1.alt	alternate-pseudohaplotype	Scaffold	Cuculus canorus	yes	haplotype
+GCF_017976425.1	fToxJac2.pri	PRJNA717219	GCA_017976295.1	fToxJac2.alt	alternate-pseudohaplotype	Scaffold	Toxotes jaculatrix	yes	haplotype
+GCF_018492685.1	fAloSap1.pri	PRJNA776885	GCA_018492705.1	fAloSap1.alt	alternate-pseudohaplotype	Scaffold	Alosa sapidissima	yes	haplotype
+GCF_019393635.1	mDroGli1.pri	PRJNA776875	GCA_019395325.1	mDroGli1.alt	alternate-pseudohaplotype	Scaffold	Dromiciops gliroides	yes	haplotype
+GCF_020382885.2	fScaArg1.pri	PRJNA749579	GCA_020382885.1	fScaArg1.pri	haploid	Chromosome	Scatophagus argus	no	same record (version bump or GCA/GCF pair)
+GCF_020382885.2	fScaArg1.pri	PRJNA768832	GCA_020382915.1	fScaArg1.alt	alternate-pseudohaplotype	Scaffold	Scatophagus argus	yes	haplotype
+GCF_020740605.2	mLemCat1.pri	PRJNA561949	GCA_020740605.1	mLemCat1.pri	haploid	Chromosome	Lemur catta	no	same record (version bump or GCA/GCF pair)
+GCF_020740605.2	mLemCat1.pri	PRJNA562215	GCA_020740595.1	mLemCat1.alt	alternate-pseudohaplotype	Scaffold	Lemur catta	yes	haplotype
+GCF_020740685.1	mJacJac1.mat.Y.cur	PRJNA776884	GCA_020740715.1	mJacJac1.pat.decon	alternate-pseudohaplotype	Scaffold	Jaculus jaculus	yes	haplotype
+GCF_020740725.1	bCorHaw1.pri.cur	PRJNA776866	GCA_020740675.1	bCorHaw1.alt.cur	alternate-pseudohaplotype	Contig	Corvus hawaiiensis	yes	haplotype
+GCF_020740795.1	bApuApu2.pri.cur	PRJNA776865	GCA_020740585.1	bApuApu2.alt.cur	alternate-pseudohaplotype	Scaffold	Apus apus	yes	haplotype
+GCF_020745735.1	sHemOce1.pat.X.cur.	PRJNA776876	GCA_020745765.1	sHemOce1.mat.decon	alternate-pseudohaplotype	Scaffold	Hemiscyllium ocellatum	yes	haplotype
+GCF_020745825.1	Agelaius phoeniceus 1.1	PRJNA735624	GCA_020745825.3	Agelaius phoeniceus 1.1	haploid	Chromosome	Agelaius phoeniceus	no	same record (version bump or GCA/GCF pair)
+GCF_020826845.1	mDicBic1.mat.cur	PRJNA776883	GCA_020826835.1	mDicBic1.pat.decon	alternate-pseudohaplotype	Scaffold	Diceros bicornis minor	yes	haplotype
+GCF_021462225.1	DD_fGirMul_XY1	PRJNA768329	GCA_021462225.2	DD_fGirMul_XY1	haploid	Chromosome	Girardinichthys multiradiatus	no	same record (version bump or GCA/GCF pair)
+GCF_023053635.1	rElgMul1.1.pri	PRJNA810483	GCA_023053635.2	rElgMul1.1.pri	haploid	Chromosome	Elgaria multicarinata webbii	no	same record (version bump or GCA/GCF pair)
+GCF_023053635.1	rElgMul1.1.pri	PRJNA808337	GCA_023053675.2	rElgMul1.1.alt	alternate-pseudohaplotype	Scaffold	Elgaria multicarinata webbii	yes	haplotype
+GCF_023343835.1	bLagMut1 primary	PRJNA843060	GCA_023344045.1	bLagMut1 alternate	alternate-pseudohaplotype	Scaffold	Lagopus muta	yes	haplotype
+GCF_023634085.1	bFalChe1.pri	PRJNA844067	GCA_023634115.1	bFalChe1.alt	alternate-pseudohaplotype	Scaffold	Falco cherrug	yes	haplotype
+GCF_023634155.1	bFalPer1.pri	PRJNA844070	GCA_023634185.1	bFalPer1.alt	alternate-pseudohaplotype	Contig	Falco peregrinus	yes	haplotype
+GCF_023638135.1	bFalBia1.pri	PRJNA844077	GCA_023634305.1	bFalBia1.alt	alternate-pseudohaplotype	Contig	Falco biarmicus	yes	haplotype
+GCF_024139225.1	mSunEtr1.pri.cur	PRJNA844068	GCA_024140225.1	mSunEtr1.alt.cur	alternate-pseudohaplotype	Scaffold	Suncus etruscus	yes	haplotype
+GCF_024166365.1	mEleMax1 primary haplotype	PRJNA855931	GCA_051911805.1	mEleMax1.hap2	haploid	Chromosome	Elephas maximus indicus	yes	haplotype
+GCF_024166365.1	mEleMax1 primary haplotype	PRJNA855931	GCA_051911825.1	mEleMax1.hap1	haploid	Chromosome	Elephas maximus indicus	yes	haplotype
+GCF_024166365.1	mEleMax1 primary haplotype	PRJNA855931	GCA_024166345.1	mEleMax1 alternate haplotype	alternate-pseudohaplotype	Contig	Elephas maximus indicus	yes	haplotype
+GCF_025201925.1	rGopFla2.mat.asm	PRJNA842024	GCA_025201965.1	rGopFla2.pat.asm	haploid	Scaffold	Gopherus flavomarginatus	yes	haplotype
+GCF_025265405.1	mMesDen1 primary haplotype	PRJNA875937	GCA_025094165.1	mMesDen1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Mesoplodon densirostris	yes	haplotype
+GCF_026419915.1	bHarHar1 primary haplotype	PRJNA903882	GCA_026419925.1	bHarHar1	alternate-pseudohaplotype	Scaffold	Harpia harpyja	yes	haplotype
+GCF_026419965.1	mKogBre1 haplotype 1	PRJNA903912	GCA_026419985.1	mKogBre1 haplotype 2	haploid	Chromosome	Kogia breviceps	yes	haplotype
+GCF_026979565.1	bVidCha1 merged haplotype	PRJNA912708	GCA_026979555.1	bVidCha1 purged dups haplotype	haploid	Contig	Vidua chalybeata	no	not a haplotype (legacy/unrelated assembly)
+GCF_027172205.1	rPodRaf1.pri	PRJNA914745	GCA_027172095.1	rPodRaf1.alt	alternate-pseudohaplotype	Scaffold	Podarcis raffonei	yes	haplotype
+GCF_027358585.1	fPanHyp1.pri	PRJNA915404	GCA_027382375.1	fPanHyp1.alt	alternate-pseudohaplotype	Scaffold	Pangasianodon hypophthalmus	yes	haplotype
+GCF_027358695.1	aSpeBom1.2.pri	PRJNA838345	GCA_027358695.2	aSpeBom1.2.pri	haploid	Chromosome	Spea bombifrons	no	same record (version bump or GCA/GCF pair)
+GCF_027358695.1	aSpeBom1.2.pri	PRJNA915367	GCA_027382365.2	aSpeBom1.2.alt	alternate-pseudohaplotype	Contig	Spea bombifrons	yes	haplotype
+GCF_027406575.1	mNycCou1.pri	PRJNA915385	GCA_027406535.1	mNycCou1.alt	alternate-pseudohaplotype	Contig	Nycticebus coucang	yes	haplotype
+GCF_027409185.1	mCynVol1.pri	PRJNA913149	GCA_027409165.1	mCynVol1.alt	alternate-pseudohaplotype	Contig	Cynocephalus volans	yes	haplotype
+GCF_027409825.1	fScoJap1.pri	PRJNA914746	GCA_027409835.1	fScoJap1.alt	alternate-pseudohaplotype	Scaffold	Scomber japonicus	yes	haplotype
+GCF_027477595.1	bHaeMex1.pri	PRJNA915091	GCA_027406555.1	bHaeMex1.alt	alternate-pseudohaplotype	Scaffold	Haemorhous mexicanus	yes	haplotype
+GCF_027579445.1	bAmmNel1.pri	PRJNA922164	GCA_027579665.1	bAmmNel1.alt	alternate-pseudohaplotype	Contig	Ammospiza nelsoni	yes	haplotype
+GCF_027579695.1	fNeoGra1.pri	PRJNA922166	GCA_027579805.1	fNeoGra1.alt	alternate-pseudohaplotype	Scaffold	Neoarius graeffei	yes	haplotype
+GCF_027579735.1	aBomBom1.pri	PRJNA922148	GCA_027579415.1	aBomBom1.alt	alternate-pseudohaplotype	Contig	Bombina bombina	yes	haplotype
+GCF_027595985.1	mSorAra2.pri	PRJNA922145	GCA_027595995.1	mSorAra2.alt	alternate-pseudohaplotype	Contig	Sorex araneus	yes	haplotype
+GCF_027789765.1	aDenEbr1.pat	PRJNA922582	GCA_027789725.1	aDenEbr1.mat	haploid	Scaffold	Dendropsophus ebraccatus	yes	haplotype
+GCF_027887145.1	bAmmCau1.pri	PRJNA922976	GCA_027887135.1	bAmmCau1.alt	alternate-pseudohaplotype	Contig	Ammospiza caudacuta	yes	haplotype
+GCF_027887155.1	rMalTer1.hap1	PRJNA923333	GCA_027887205.1	rMalTer1.hap2	haploid	Chromosome	Malaclemys terrapin pileata	yes	haplotype
+GCF_027887165.1	mMonDom1.pri	PRJNA915592	GCA_027887165.2	mMonDom1.pri	haploid	Chromosome	Monodelphis domestica	no	same record (version bump or GCA/GCF pair)
+GCF_027887165.1	mMonDom1.pri	PRJNA915592	GCF_027887165.2	mMonDom1.pri	haploid	Chromosome	Monodelphis domestica	no	same record (version bump or GCA/GCF pair)
+GCF_027887165.1	mMonDom1.pri	PRJNA922994	GCA_027917375.1	mMonDom1.alt	alternate-pseudohaplotype	Scaffold	Monodelphis domestica	yes	haplotype
+GCF_028017835.1	rEmyOrb1.hap1	PRJNA927029	GCA_028017845.1	rEmyOrb1.hap2	haploid	Scaffold	Emys orbicularis	yes	haplotype
+GCF_028018385.1	mNeoNeb1.pri	PRJNA927027	GCA_028018655.1	mNeoNeb1.alt	alternate-pseudohaplotype	Contig	Neofelis nebulosa	yes	haplotype
+GCF_028018845.1	bMelGeo1.pri	PRJNA927021	GCA_028019105.1	bMelGeo1.alt	alternate-pseudohaplotype	Contig	Melospiza georgiana	yes	haplotype
+GCF_028021215.1	mEscRob2.pri	PRJNA927345	GCA_028021475.1	mEscRob2.alt	alternate-pseudohaplotype	Contig	Eschrichtius robustus	yes	haplotype
+GCF_028023285.1	mBalRic1.hap2	PRJNA927325	GCA_028017805.1	mBalRic1.hap1	haploid	Scaffold	Balaenoptera ricei	yes	haplotype
+GCF_028372415.1	mMacEug1.pri_v2	PRJNA838350	GCA_028372415.2	mMacEug1.pri_v2	haploid	Chromosome	Notamacropus eugenii	no	same record (version bump or GCA/GCF pair)
+GCF_028372415.1	mMacEug1.pri_v2	PRJNA928718	GCA_028389975.1	mMacEug1.alt	alternate-pseudohaplotype	Scaffold	Notamacropus eugenii	yes	haplotype
+GCF_028389875.1	bPtePen1.pri	PRJNA928731	GCA_028389885.1	bPtePen1.alt	alternate-pseudohaplotype	Contig	Rhea pennata	yes	haplotype
+GCF_028390025.1	aPseCor3.hap2	PRJNA928730	GCA_028390055.1	aPseCor3.hap1	haploid	Scaffold	Pseudophryne corroboree	yes	haplotype
+GCF_028500815.1	bRisTri1.patW.cur.20221130	PRJNA911786	GCA_028501385.1	bRisTri1.mat.cur.20221130	haploid	Chromosome	Rissa tridactyla	yes	haplotype
+GCF_028564815.1	mEubGla1.1.hap2.+ XY	PRJNA924128	GCA_028564815.2	mEubGla1.1.hap2.+ XY	haploid	Chromosome	Eubalaena glacialis	no	same record (version bump or GCA/GCF pair)
+GCF_028564815.1	mEubGla1.1.hap2.+ XY	PRJNA932450	GCA_028571275.2	mEubGla1.1.hap1	haploid	Chromosome	Eubalaena glacialis	yes	haplotype
+GCF_028858705.1	bGruAme1.mat	PRJNA938116	GCA_028858595.1	bGruAme1.pat	haploid	Chromosome	Grus americana	yes	haplotype
+GCF_028858725.1	bColStr4.1.hap1	PRJNA936149	GCA_028858725.2	bColStr4.1.hap1	haploid	Chromosome	Colius striatus	no	same record (version bump or GCA/GCF pair)
+GCF_028858725.1	bColStr4.1.hap1	PRJNA938129	GCA_028858625.2	bColStr4.1.hap2	haploid	Chromosome	Colius striatus	yes	haplotype
+GCF_028858775.2	NHGRI_mPanTro3-v2.1_pri	PRJNA916736	GCA_028858775.3	NHGRI_mPanTro3-v2.1_pri	haploid	Chromosome	Pan troglodytes	no	same record (version bump or GCA/GCF pair)
+GCF_028858775.2	NHGRI_mPanTro3-v2.1_pri	PRJNA930872	GCA_028858805.2	NHGRI_mPanTro3-v2.0_alt	alternate-pseudohaplotype	Chromosome	Pan troglodytes	yes	haplotype
+GCF_028878055.3	NHGRI_mSymSyn1-v2.1_pri	PRJNA930781	GCA_028878085.3	NHGRI_mSymSyn1-v2.0_alt	alternate-pseudohaplotype	Chromosome	Symphalangus syndactylus	yes	haplotype
+GCF_028885625.2	NHGRI_mPonPyg2-v2.1_pri	PRJNA916742	GCA_028885625.3	NHGRI_mPonPyg2-v2.1_pri	haploid	Chromosome	Pongo pygmaeus	no	same record (version bump or GCA/GCF pair)
+GCF_028885625.2	NHGRI_mPonPyg2-v2.1_pri	PRJNA930876	GCA_028885525.2	NHGRI_mPonPyg2-v2.0_alt	alternate-pseudohaplotype	Chromosome	Pongo pygmaeus	yes	haplotype
+GCF_028885655.2	NHGRI_mPonAbe1-v2.1_pri	PRJNA916743	GCA_028885655.3	NHGRI_mPonAbe1-v2.1_pri	haploid	Chromosome	Pongo abelii	no	same record (version bump or GCA/GCF pair)
+GCF_028885655.2	NHGRI_mPonAbe1-v2.1_pri	PRJNA930875	GCA_028885685.2	NHGRI_mPonAbe1-v2.0_alt	alternate-pseudohaplotype	Chromosome	Pongo abelii	yes	haplotype
+GCF_029281585.2	NHGRI_mGorGor1-v2.1_pri	PRJNA942267	GCA_029281585.3	NHGRI_mGorGor1-v2.1_pri	haploid	Chromosome	Gorilla gorilla gorilla	no	same record (version bump or GCA/GCF pair)
+GCF_029281585.2	NHGRI_mGorGor1-v2.1_pri	PRJNA930782	GCA_028885495.2	NHGRI_mGorGor1-v2.0_mat	haploid	Chromosome	Gorilla gorilla gorilla	yes	haplotype
+GCF_029281585.2	NHGRI_mGorGor1-v2.1_pri	PRJNA930782	GCA_028885475.2	NHGRI_mGorGor1-v2.0_pat	haploid	Chromosome	Gorilla gorilla gorilla	yes	haplotype
+GCF_029289425.2	NHGRI_mPanPan1-v2.1_pri	PRJNA942951	GCA_029289425.3	NHGRI_mPanPan1-v2.1_pri	haploid	Chromosome	Pan paniscus	no	same record (version bump or GCA/GCF pair)
+GCF_029289425.2	NHGRI_mPanPan1-v2.1_pri	PRJNA930783	GCA_028858825.2	NHGRI_mPanPan1-v2.0_pat	haploid	Chromosome	Pan paniscus	yes	haplotype
+GCF_029289425.2	NHGRI_mPanPan1-v2.1_pri	PRJNA930783	GCA_028858845.2	NHGRI_mPanPan1-v2.0_mat	haploid	Chromosome	Pan paniscus	yes	haplotype
+GCF_029499605.1	aHylSar1.hap1	PRJNA945447	GCA_029493135.1	aHylSar1.hap2	haploid	Scaffold	Hyla sarda	yes	haplotype
+GCF_029633855.1	fHopMal1.hap1	PRJNA923842	GCA_029633855.2	fHopMal1.hap1	haploid	Chromosome	Hoplias malabaricus	no	same record (version bump or GCA/GCF pair)
+GCF_029633855.1	fHopMal1.hap1	PRJNA952991	GCA_029633875.2	fHopMal1.hap2	haploid	Chromosome	Hoplias malabaricus	yes	haplotype
+GCF_029633865.1	fLamInc1.hap2	PRJNA952990	GCA_029633845.1	fLamInc1.hap1	haploid	Scaffold	Lampris incognitus	yes	haplotype
+GCF_029931775.1	rEulEur1.hap1	PRJNA935365	GCA_029931755.1	rEulEur1.hap2	haploid	Scaffold	Euleptes europaea	yes	haplotype
+GCF_030014295.1	mLoxAfr1.hap2	PRJNA970377	GCA_030020305.1	mLoxAfr1.hap1	haploid	Scaffold	Loxodonta africana	yes	haplotype
+GCF_030014385.1	fTriRos1.hap1	PRJNA971190	GCA_030015355.1	fTriRos1.hap2	haploid	Scaffold	Trichomycterus rosablanca	yes	haplotype
+GCF_030020395.1	mManPen7.hap1	PRJNA972736	GCA_030020945.1	mManPen7.hap2	haploid	Scaffold	Manis pentadactyla	yes	haplotype
+GCF_030028045.1	mHipAmp2.hap2	PRJNA972732	GCA_030028035.1	mHipAmp2.hap1	haploid	Scaffold	Hippopotamus amphibius kiboko	yes	haplotype
+GCF_030028105.1	sMobBir1.hap1	PRJNA954412	GCA_030035685.1	sMobBir1.hap2	haploid	Chromosome	Mobula birostris	yes	haplotype
+GCF_030035675.1	rRhiFlo1.hap2	PRJNA972733	GCA_030035715.1	rRhiFlo1.hap1	haploid	Scaffold	Rhineura floridana	yes	haplotype
+GCF_030144855.1	sHypSab1.hap1	PRJNA976741	GCA_030144785.1	sHypSab1.hap2	haploid	Chromosome	Hypanus sabinus	yes	haplotype
+GCF_030435755.1	mOchPri1.hap1	PRJNA988022	GCA_030435715.1	mOchPri1.hap2	haploid	Chromosome	Ochotona princeps	yes	haplotype
+GCF_030435805.1	mMusLut2.pri	PRJNA986837	GCA_030435785.1	mMusLut2.alt	alternate-pseudohaplotype	Contig	Mustela lutreola	yes	haplotype
+GCF_030445035.2	mDasNov1.1.hap2	PRJNA993262	GCA_030445055.2	mDasNov1.1.hap1	haploid	Chromosome	Dasypus novemcinctus	yes	haplotype
+GCF_030463535.1	fSalBra1.hap2	PRJNA976265	GCA_030448965.1	fSalBra1.hap1	haploid	Scaffold	Salminus brasiliensis	yes	haplotype
+GCF_030490865.1	bPoeAtr1.hap1	PRJNA1078797	GCA_030490855.1	bPoeAtr1.hap2	haploid	Chromosome	Poecile atricapillus	yes	haplotype
+GCF_030684315.1	sSteTig4.hap1	PRJNA1078790	GCA_030684295.1	sSteTig4.hap2	haploid	Scaffold	Stegostoma tigrinum	yes	haplotype
+GCF_030867095.1	rAllMis1	PRJNA1008637	GCA_030867065.1	rAllMis1	haploid	Scaffold	Alligator mississippiensis	no	not a haplotype (legacy/unrelated assembly)
+GCF_030936135.1	bGavSte3.hap2	PRJNA1009091	GCA_030936125.1	bGavSte3.hap1	haploid	Chromosome	Gavia stellata	yes	haplotype
+GCF_031021105.1	rEryReg1.hap1	PRJNA1009437	GCA_031021085.1	rEryReg1.hap2	haploid	Contig	Erythrolamprus reginae	yes	haplotype
+GCF_031021105.1	rEryReg1.hap1	PRJNA1009437	GCA_031001685.1	rEryReg1.hap3	haploid	Contig	Erythrolamprus reginae	yes	haplotype
+GCF_032444005.1	aRanImi1.pri	PRJNA1023201	GCA_032442605.1	aRanImi1.alt	alternate-pseudohaplotype	Contig	Ranitomeya imitator	yes	haplotype
+GCF_035084215.1	sHepPer1.hap1	PRJNA1061196	GCA_035084135.2	sHepPer1.hap2	haploid	Chromosome	Heptranchias perlo	yes	haplotype
+GCF_035149785.1	rCanAsp1.hap2	PRJNA1062323	GCA_035125265.1	rCanAsp1.hap1	haploid	Scaffold	Candoia aspera	yes	haplotype
+GCF_035609145.1	aEleCoq1.hap1	PRJNA1061194	GCA_035609135.1	aEleCoq1.hap2	haploid	Chromosome	Eleutherodactylus coqui	yes	haplotype
+GCF_035770615.1	bMelMel2.pri	PRJNA1061206	GCA_035771015.1	bMelMel2.alt	alternate-pseudohaplotype	Contig	Melospiza melodia melodia	yes	haplotype
+GCF_036013445.1	bCalNic1.hap1	PRJNA1061556	GCA_036010745.1	bCalNic1.hap2	haploid	Chromosome	Caloenas nicobarica	yes	haplotype
+GCF_036013475.1	bColLiv1.pat.W.v2	PRJNA1054131	GCA_036013475.2	bColLiv1.pat.W.v2	haploid	Chromosome	Columba livia	no	same record (version bump or GCA/GCF pair)
+GCF_036013475.1	bColLiv1.pat.W.v2	PRJNA1063711	GCA_036010775.2	bColLiv1.mat.v2	haploid	Chromosome	Columba livia	yes	haplotype
+GCF_036169615.1	bHelExo1.hap1	PRJNA1014435	GCA_036172335.1	bHelExo1.hap2	haploid	Chromosome	Heliangelus exortis	yes	haplotype
+GCF_036172605.1	aPelFus1.pri	PRJNA1062344	GCA_036172585.1	aPelFus1.hap1	haploid	Scaffold	Pelobates fuscus	yes	haplotype
+GCF_036172605.1	aPelFus1.pri	PRJNA1062344	GCA_036172575.1	aPelFus1.hap2	haploid	Scaffold	Pelobates fuscus	yes	haplotype
+GCF_036250125.1	bDixPip1.hap1	PRJNA1068568	GCA_036250135.1	bDixPip1.hap2	haploid	Chromosome	Pseudopipra pipra	yes	haplotype
+GCF_036321535.1	mCamDro1.pat	PRJNA1068118	GCA_036321565.1	mCamDro1.hap2	haploid	Chromosome	Camelus dromedarius	yes	haplotype
+GCF_036365525.1	sHetFra1.hap1	PRJNA1066848	GCA_036365495.1	sHetFra1.hap2	haploid	Chromosome	Heterodontus francisci	yes	haplotype
+GCF_036370855.1	bDroNov1.hap1	PRJNA1067667	GCA_036417515.1	bDroNov1.hap2	haploid	Chromosome	Dromaius novaehollandiae	yes	haplotype
+GCF_036373705.1	fAmiCal2.hap1	PRJNA1072716	GCA_036365475.1	fAmiCal2.hap2	haploid	Chromosome	Amia ocellicauda	yes	haplotype
+GCF_036417665.1	bPasDom1.hap1	PRJNA1072095	GCA_036417895.1	bPasDom1.hap2	haploid	Chromosome	Passer domesticus	yes	haplotype
+GCF_036417845.1	bAptMan1.hap1	PRJNA1063290	GCA_036417975.1	bAptMan1.hap2	haploid	Chromosome	Apteryx mantelli	yes	haplotype
+GCF_036850765.1	mSacBil1_pri_phased_curated	PRJNA1031981	GCA_036850925.1	mSacBil1_alt_phased_curated	alternate-pseudohaplotype	Contig	Saccopteryx bilineata	yes	haplotype
+GCF_036850995.1	mSacLep1_pri_phased_curated	PRJNA1017487	GCA_036851165.1	mSacLep1_altContigs_phased	alternate-pseudohaplotype	Contig	Saccopteryx leptura	yes	haplotype
+GCF_036971445.1	sNarBan1.hap1	PRJNA1073908	GCA_036971175.1	sNarBan1.hap2	haploid	Chromosome	Narcine bancroftii	yes	haplotype
+GCF_037038585.1	bPatFas1.hap1	PRJNA1078807	GCA_037038585.2	bPatFas1.hap1	haploid	Chromosome	Patagioenas fasciata	no	same record (version bump or GCA/GCF pair)
+GCF_037038585.1	bPatFas1.hap1	PRJNA1080603	GCA_036971685.2	bPatFas1.hap2	haploid	Chromosome	Patagioenas fasciata	yes	haplotype
+GCF_037157495.1	bLatDis1.hap1	PRJNA1086524	GCA_037157625.1	bLatDis1.hap2	haploid	Chromosome	Lathamus discolor	yes	haplotype
+GCF_037176765.1	rAnoSag1.mat	PRJNA1086517	GCA_037176775.1	rAnoSag1.pat	haploid	Chromosome	Anolis sagrei	yes	haplotype
+GCF_037176945.1	fLatCha1.pri	PRJNA1087415	GCA_037215105.1	fLatCha1.alt	alternate-pseudohaplotype	Scaffold	Latimeria chalumnae	yes	haplotype
+GCF_037993035.1	T2T-MFA8v1.1	PRJNA1037719	GCA_037993035.2	T2T-MFA8v1.1	haploid	Complete Genome	Macaca fascicularis	no	same record (version bump or GCA/GCF pair)
+GCF_037993035.1	T2T-MFA8v1.1	PRJNA1037719	GCF_037993035.2	T2T-MFA8v1.1	haploid	Complete Genome	Macaca fascicularis	no	same record (version bump or GCA/GCF pair)
+GCF_037993035.1	T2T-MFA8v1.1	PRJNA1037719	GCA_048601705.1	T2T-MFA8v1.1	haploid	Chromosome	Macaca fascicularis	no	not a haplotype (legacy/unrelated assembly)
+GCF_039877785.1	fChaTrf1.hap1	PRJNA1112836	GCA_039877575.1	fChaTrf1.hap2	haploid	Chromosome	Chaetodon trifascialis	yes	haplotype
+GCF_039906515.1	mPseCra1.hap1	PRJNA1112839	GCA_039906525.1	mPseCra1.hap2	haploid	Chromosome	Pseudorca crassidens	yes	haplotype
+GCF_040807025.1	bStrCam1.hap1	PRJNA1135236	GCA_040807015.1	bStrCam1.hap2	haploid	Chromosome	Struthio camelus	yes	haplotype
+GCF_040894005.1	aEngPut4.maternal	PRJNA1144444	GCA_040894015.1	aEngPut4.paternal	haploid	Chromosome	Engystomops pustulosus	yes	haplotype
+GCF_040937935.1	aHypRig1.pri	PRJNA1137929	GCA_040937895.1	aHypRig1.alt	alternate-pseudohaplotype	Scaffold	Hyperolius riggenbachi	yes	haplotype
+GCF_040954835.1	fLepOcu1.hap2	PRJNA1108750	GCA_040954845.1	fLepOcu1.hap1	haploid	Chromosome	Lepisosteus oculatus	yes	haplotype
+GCF_042242105.1	fPemKlu1.hap1	PRJNA1079283	GCA_042242125.1	fPemKlu1.hap2	haploid	Chromosome	Pempheris klunzingeri	yes	haplotype
+GCF_042477335.2	ARS-UI_OviCan_v2	PRJNA967002	GCA_042859625.1	Bighorn female F1	haploid	Complete Genome	Ovis canadensis	no	not a haplotype (legacy/unrelated assembly)
+GCF_043159975.1	mMacNem.hap1	PRJNA1124998	GCA_043161795.1	mMacNem.hap2	haploid	Chromosome	Macaca nemestrina	yes	haplotype
+GCF_043641665.1	fEnoArm2.hap1	PRJNA1074348	GCA_043640875.1	fEnoArm2.hap2	haploid	Chromosome	Enoplosus armatus	yes	haplotype
+GCF_044704955.1	sPriJap1.hap1	PRJNA1174186	GCA_044704965.1	sPriJap1.hap2	haploid	Chromosome	Pristiophorus japonicus	yes	haplotype
+GCF_047511675.1	mMarFla1.hap1	PRJNA1217010	GCA_047512175.1	mMarFla1.hap2	haploid	Chromosome	Marmota flaviventris	yes	haplotype
+GCF_048164855.1	mCanLup2.hap1	PRJNA1225731	GCA_048164845.1	mCanLup2.hap2	haploid	Chromosome	Canis lupus baileyi	yes	haplotype
+GCF_900324465.2	fAnaTes1.3	PRJEB25768	GCA_900324465.3	fAnaTes1.3	haploid	Chromosome	Anabas testudineus	no	same record (version bump or GCA/GCF pair)
+GCF_900324465.2	fAnaTes1.3	PRJEB25768	GCF_900324465.3	fAnaTes1.3	haploid	Chromosome	Anabas testudineus	no	same record (version bump or GCA/GCF pair)
+GCF_900324465.2	fAnaTes1.3	PRJEB30393	GCA_900650485.1	fAnaTes1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Anabas testudineus	yes	haplotype
+GCF_900324485.2	fMasArm1.3	PRJEB25769	GCA_900324485.3	fMasArm1.3	haploid	Chromosome	Mastacembelus armatus	no	same record (version bump or GCA/GCF pair)
+GCF_900324485.2	fMasArm1.3	PRJEB25769	GCF_900324485.3	fMasArm1.3	haploid	Chromosome	Mastacembelus armatus	no	same record (version bump or GCA/GCF pair)
+GCF_900324485.2	fMasArm1.3	PRJEB31554	GCA_900700395.1	fMasArm1.2 alternate haplotype	alternate-pseudohaplotype	Contig	Mastacembelus armatus	yes	haplotype
+GCF_900496995.4	bAquChr1.4	PRJEB33202	GCA_902153765.2	bAquChr1.4 alternate haplotype	alternate-pseudohaplotype	Scaffold	Aquila chrysaetos chrysaetos	yes	haplotype
+GCF_900634415.1	fCotGob3.1	PRJEB30272	GCA_900634435.1	fCotGob3.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Cottoperca gobio	yes	haplotype
+GCF_900634625.1	fParRan2.2	PRJEB30257	GCA_900634625.2	fParRan2.2	haploid	Chromosome	Parambassis ranga	no	same record (version bump or GCA/GCF pair)
+GCF_900634625.1	fParRan2.2	PRJEB30257	GCF_900634625.2	fParRan2.2	haploid	Chromosome	Parambassis ranga	no	same record (version bump or GCA/GCF pair)
+GCF_900634625.1	fParRan2.2	PRJEB30286	GCA_900651595.1	fParRan2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Parambassis ranga	yes	haplotype
+GCF_900634775.1	fGouWil2.2	PRJEB30359	GCA_900634775.2	fGouWil2.2	haploid	Chromosome	Gouania willdenowi	no	same record (version bump or GCA/GCF pair)
+GCF_900634775.1	fGouWil2.2	PRJEB30359	GCF_900634775.2	fGouWil2.2	haploid	Chromosome	Gouania willdenowi	no	same record (version bump or GCA/GCF pair)
+GCF_900634775.1	fGouWil2.2	PRJEB30363	GCA_900650505.1	fGouWil2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Gouania willdenowi	yes	haplotype
+GCF_900634795.4	fBetSpl5.4	PRJEB30367	GCA_900651605.2	fBetSpl5.4 alternate haplotype	alternate-pseudohaplotype	Scaffold	Betta splendens	yes	haplotype
+GCF_900700375.1	fDenClu1.2	PRJEB31545	GCA_900700375.2	fDenClu1.2	haploid	Chromosome	Denticeps clupeoides	no	same record (version bump or GCA/GCF pair)
+GCF_900700375.1	fDenClu1.2	PRJEB31545	GCF_900700375.2	fDenClu1.2	haploid	Chromosome	Denticeps clupeoides	no	same record (version bump or GCA/GCF pair)
+GCF_900700375.1	fDenClu1.2	PRJEB31550	GCA_900700345.2	fDenClu1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Denticeps clupeoides	yes	haplotype
+GCF_900747795.2	fErpCal1.3	PRJEB31579	GCA_900747795.4	fErpCal1.3	haploid	Chromosome	Erpetoichthys calabaricus	no	same record (version bump or GCA/GCF pair)
+GCF_900747795.2	fErpCal1.3	PRJEB31587	GCA_900700845.3	fErpCal1.3 alternate haplotype	alternate-pseudohaplotype	Scaffold	Erpetoichthys calabaricus	yes	haplotype
+GCF_900880675.1	fSpaAur1.2	PRJEB31901	GCA_900880675.2	fSpaAur1.2	haploid	Chromosome	Sparus aurata	no	same record (version bump or GCA/GCF pair)
+GCF_900880675.1	fSpaAur1.2	PRJEB31901	GCF_900880675.2	fSpaAur1.2	haploid	Chromosome	Sparus aurata	no	same record (version bump or GCA/GCF pair)
+GCF_900880675.1	fSpaAur1.2	PRJEB31904	GCA_900880695.1	fSpaAur1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sparus aurata	yes	haplotype
+GCF_900963305.1	fEcheNa1.2	PRJEB31992	GCA_900963305.2	fEcheNa1.2	haploid	Chromosome	Echeneis naucrates	no	same record (version bump or GCA/GCF pair)
+GCF_900963305.1	fEcheNa1.2	PRJEB31992	GCF_900963305.2	fEcheNa1.2	haploid	Chromosome	Echeneis naucrates	no	same record (version bump or GCA/GCF pair)
+GCF_900963305.1	fEcheNa1.2	PRJEB31994	GCA_900963505.1	fEcheNa1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Echeneis naucrates	yes	haplotype
+GCF_900964775.1	fSclFor1.1	PRJEB31997	GCA_900964985.2	fSclFor1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Scleropages formosus	yes	haplotype
+GCF_901000725.2	fTakRub1.3	PRJEB31988	GCA_901000725.3	fTakRub1.3	haploid	Chromosome	Takifugu rubripes	no	same record (version bump or GCA/GCF pair)
+GCF_901000725.2	fTakRub1.3	PRJEB31988	GCF_901000725.3	fTakRub1.3	haploid	Chromosome	Takifugu rubripes	no	same record (version bump or GCA/GCF pair)
+GCF_901000725.2	fTakRub1.3	PRJEB31991	GCA_901000745.3	fTakRub1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Takifugu rubripes	yes	haplotype
+GCF_901001135.1	aRhiBiv1.2	PRJEB32111	GCA_901001135.2	aRhiBiv1.2	haploid	Chromosome	Rhinatrema bivittatum	no	same record (version bump or GCA/GCF pair)
+GCF_901001135.1	aRhiBiv1.2	PRJEB32111	GCF_901001135.2	aRhiBiv1.2	haploid	Chromosome	Rhinatrema bivittatum	no	same record (version bump or GCA/GCF pair)
+GCF_901001135.1	aRhiBiv1.2	PRJEB32113	GCA_901001175.1	aRhiBiv1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Rhinatrema bivittatum	yes	haplotype
+GCF_901709675.1	fSynAcu1.2	PRJEB32741	GCA_901709675.2	fSynAcu1.2	haploid	Chromosome	Syngnathus acus	no	same record (version bump or GCA/GCF pair)
+GCF_901709675.1	fSynAcu1.2	PRJEB32743	GCA_948146105.1	fSynAcu2.1	haploid	Chromosome	Syngnathus acus	no	not a haplotype (legacy/unrelated assembly)
+GCF_901709675.1	fSynAcu1.2	PRJEB32743	GCA_901709685.1	fSynAcu1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Syngnathus acus	yes	haplotype
+GCF_901709675.1	fSynAcu1.2	PRJEB32743	GCA_948146095.1	fSynAcu2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Syngnathus acus	no	different specimen (fSynAcu2 vs fSynAcu1)
+GCF_902148845.1	fSalaFa1.1	PRJEB33185	GCA_902148835.1	fSalaFa1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Salarias fasciatus	yes	haplotype
+GCF_902148855.1	fSphaOr1.1	PRJEB33178	GCA_902148825.1	fSphaOr1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sphaeramia orbicularis	yes	haplotype
+GCF_902150065.1	fMyrMur1.1	PRJEB33189	GCA_902148815.1	fMyrMur1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Myripristis murdjan	yes	haplotype
+GCF_902167405.1	gadMor3.0	PRJEB33456	GCA_902167395.1	gadMor3.0 alternate haplotype	alternate-pseudohaplotype	Scaffold	Gadus morhua	yes	haplotype
+GCF_902362185.1	fChaCha1.1	PRJEB33883	GCA_902362175.1	fChaCha1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Chanos chanos	yes	haplotype
+GCF_902459465.1	eAstRub1.3	PRJEB33974	GCA_902459465.3	eAstRub1.3	haploid	Chromosome	Asterias rubens	no	same record (version bump or GCA/GCF pair)
+GCF_902459465.1	eAstRub1.3	PRJEB33975	GCA_902459445.1	eAstRub1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Asterias rubens	yes	haplotype
+GCF_902459505.1	aGeoSer1.2	PRJEB33992	GCA_902459505.2	aGeoSer1.2	haploid	Chromosome	Geotrypetes seraphini	no	same record (version bump or GCA/GCF pair)
+GCF_902459505.1	aGeoSer1.2	PRJEB33992	GCF_902459505.2	aGeoSer1.2	haploid	Chromosome	Geotrypetes seraphini	no	same record (version bump or GCA/GCF pair)
+GCF_902459505.1	aGeoSer1.2	PRJEB33993	GCA_902459495.1	aGeoSer1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Geotrypetes seraphini	yes	haplotype
+GCF_902500255.1	fThaAma1.1	PRJEB34607	GCA_902500245.1	fThaAma1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Thalassophryne amazonica	yes	haplotype
+GCF_902655055.1	mLutLut1.2	PRJEB35339	GCA_902655055.2	mLutLut1.2	haploid	Chromosome	Lutra lutra	no	same record (version bump or GCA/GCF pair)
+GCF_902655055.1	mLutLut1.2	PRJEB35340	GCA_902653095.1	mLutLut1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Lutra lutra	yes	haplotype
+GCF_902686445.1	mSciCar1.2	PRJEB35386	GCA_902686445.2	mSciCar1.2	haploid	Chromosome	Sciurus carolinensis	no	same record (version bump or GCA/GCF pair)
+GCF_902686445.1	mSciCar1.2	PRJEB35387	GCA_902685475.1	mSciCar1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sciurus carolinensis	yes	haplotype
+GCF_902713425.1	fAciRut3.2 maternal haplotype	PRJEB35912	GCA_902713425.2	fAciRut3.2 maternal haplotype	haploid	Chromosome	Acipenser ruthenus	no	same record (version bump or GCA/GCF pair)
+GCF_902713425.1	fAciRut3.2 maternal haplotype	PRJEB35914	GCA_902713435.2	fAciRut3.2 paternal haplotype	haploid	Chromosome	Acipenser ruthenus	yes	haplotype
+GCF_902713615.1	sScyCan1.2	PRJEB35945	GCA_902713615.2	sScyCan1.2	haploid	Chromosome	Scyliorhinus canicula	no	same record (version bump or GCA/GCF pair)
+GCF_902713615.1	sScyCan1.2	PRJEB35945	GCF_902713615.2	sScyCan1.2	haploid	Chromosome	Scyliorhinus canicula	no	same record (version bump or GCA/GCF pair)
+GCF_902713615.1	sScyCan1.2	PRJEB35946	GCA_902713625.2	sScyCan1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Scyliorhinus canicula	yes	haplotype
+GCF_903992535.2	mArvAmp1.2	PRJEB39551	GCA_903992525.1	mArvAmp1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Arvicola amphibius	yes	haplotype
+GCF_904848185.1	fAcaLat1.1	PRJEB40702	GCA_904848175.1	fAcaLat1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Acanthopagrus latus	yes	haplotype
+GCF_905171765.1	aBufBuf1.1	PRJEB42238	GCA_905171715.1	aBufBuf1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Bufo bufo	yes	haplotype
+GCF_905171775.1	aRanTem1.1	PRJEB42239	GCA_905171725.1	aRanTem1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Rana temporaria	yes	haplotype
+GCF_910594005.1	mCerEla1.1	PRJEB45838	GCA_910594005.2	mCerEla1.hap1.2	haploid	Chromosome	Cervus elaphus	no	same record (version bump or GCA/GCF pair)
+GCF_910594005.1	mCerEla1.1	PRJEB45171	GCA_910593805.2	mCerEla1.hap2.2	haploid	Chromosome	Cervus elaphus	yes	haplotype
+GCF_910596095.1	fThuMac1.1	PRJEB45115	GCA_910596085.1	fThuMac1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Thunnus maccoyii	yes	haplotype
+GCF_914725855.1	fThuAlb1.1	PRJEB47267	GCA_914725855.3	fThuAlb1.3	haploid	Chromosome	Thunnus albacares	no	same record (version bump or GCA/GCF pair)
+GCF_914725855.1	fThuAlb1.1	PRJEB45170	GCA_964304625.1	jmKudNeot1.1	haploid	Chromosome	Kudoa neothunni	no	different species
+GCF_914725855.1	fThuAlb1.1	PRJEB45170	GCA_914744365.3	fThuAlb1.3 alternate haplotype	alternate-pseudohaplotype	Contig	Thunnus albacares	yes	haplotype
+GCF_914725855.1	fThuAlb1.1	PRJEB45170	GCA_964304655.1	jmKudNeot1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Kudoa neothunni	no	different species
+GCF_922984935.1	mMelMel3.2 paternal haplotype	PRJEB49353	GCA_922984935.2	mMelMel3.2 paternal haplotype	haploid	Chromosome	Meles meles	no	same record (version bump or GCA/GCF pair)
+GCF_922984935.1	mMelMel3.2 paternal haplotype	PRJEB49353	GCF_922984935.2	mMelMel3.2 paternal haplotype	haploid	Chromosome	Meles meles	no	same record (version bump or GCA/GCF pair)
+GCF_922984935.1	mMelMel3.2 paternal haplotype	PRJEB46333	GCA_922990625.1	mMelMel3.1 maternal haplotype uncurated	haploid	Scaffold	Meles meles	yes	haplotype
+GCF_929443795.1	bAccGen1.2	PRJEB50702	GCA_929443795.2	bAccGen1.2	haploid	Chromosome	Astur gentilis	no	same record (version bump or GCA/GCF pair)
+GCF_929443795.1	bAccGen1.2	PRJEB50702	GCF_929443795.2	bAccGen1.2	haploid	Chromosome	Astur gentilis	no	same record (version bump or GCA/GCF pair)
+GCF_929443795.1	bAccGen1.2	PRJEB48396	GCA_929447715.1	bAccGen1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Astur gentilis	yes	haplotype
+GCF_937001465.1	mOrcOrc1.1	PRJEB51334	GCA_937001455.1	mOrcOrc1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Orcinus orca	yes	haplotype
+GCF_947179515.1	mApoSyl1.1	PRJEB53556	GCA_947179525.1	mApoSyl1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Apodemus sylvaticus	yes	haplotype
+GCF_947347685.1	fPlePla1.1	PRJEB56054	GCA_947347695.1	fPlePla1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Pleuronectes platessa	yes	haplotype
+GCF_947461875.1	bHalAlb1.1	PRJEB57284	GCA_947461935.1	bHalAlb1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Haliaeetus albicilla	yes	haplotype
+GCF_949316205.1	fPlaFle2.1	PRJEB59806	GCA_949316195.1	fPlaFle2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Platichthys flesus	yes	haplotype
+GCF_949316345.1	fPunPun2.1	PRJEB59310	GCA_949316245.1	fPunPun2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Pungitius pungitius	yes	haplotype
+GCF_949774975.1	mLagAlb1.1	PRJEB60663	GCA_949774935.1	mLagAlb1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Lagenorhynchus albirostris	yes	haplotype
+GCF_949987515.2	mDelDel1.2	PRJEB60667	GCA_949987525.2	mDelDel1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Delphinus delphis	yes	haplotype
+GCF_949987535.1	mBalAcu1.1	PRJEB60647	GCA_950005055.1	mBalAcu1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Balaenoptera acutorostrata	yes	haplotype
+GCF_950005125.1	mChiNiv1.1	PRJEB59810	GCA_950005115.1	mChiNiv1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Chionomys nivalis	yes	haplotype
+GCF_950295315.1	mEriEur2.1	PRJEB60669	GCA_950295305.1	mEriEur2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Erinaceus europaeus	yes	haplotype
+GCF_958295425.1	fSolSol10.1	PRJEB61337	GCA_958295035.1	fSolSol10.1 alternate haplotype	alternate-pseudohaplotype	Contig	Solea solea	yes	haplotype
+GCF_963082965.1	fCarCar2.1	PRJEB62001	GCA_963082795.1	fCarCar2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Carassius carassius	yes	haplotype
+GCF_963259705.1	mMyoDau2.1	PRJEB65246	GCA_963259705.2	mMyoDau2.hap1.2	haploid	Chromosome	Myotis daubentonii	no	same record (version bump or GCA/GCF pair)
+GCF_963259705.1	mMyoDau2.1	PRJEB61137	GCA_963242275.2	mMyoDau2.hap2.2	haploid	Chromosome	Myotis daubentonii	yes	haplotype
+GCF_963455315.2	mGloMel1.2	PRJEB64971	GCA_963455345.2	mGloMel1.2 alternate haplotype	alternate-pseudohaplotype	Contig	Globicephala melas	yes	haplotype
+GCF_963506605.1	rZooViv1.1	PRJEB65185	GCA_965207765.1	rZooViv2.hap1.1	haploid	Chromosome	Zootoca vivipara	no	different specimen (rZooViv2 vs rZooViv1)
+GCF_963506605.1	rZooViv1.1	PRJEB65185	GCA_965208345.1	rZooViv2.hap2.1	haploid	Chromosome	Zootoca vivipara	no	different specimen (rZooViv2 vs rZooViv1)
+GCF_963506605.1	rZooViv1.1	PRJEB65185	GCA_963506595.1	rZooViv1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Zootoca vivipara	yes	haplotype
+GCF_963514075.1	fConCon1.1	PRJEB65259	GCA_963514125.1	fConCon1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Conger conger	yes	haplotype
+GCF_963576545.1	fLimLim1.1	PRJEB65388	GCA_963576525.1	fLimLim1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Limanda limanda	yes	haplotype
+GCF_963584025.1	fLabMix1.1	PRJEB63507	GCA_963583885.1	fLabMix1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Labrus mixtus	yes	haplotype
+GCF_963662255.1	bCinCin1.1	PRJEB61999	GCA_963662415.1	bCinCin1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Cinclus cinclus	yes	haplotype
+GCF_963691925.1	fScoSco1.1	PRJEB69500	GCA_963691945.1	fScoSco1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Scomber scombrus	yes	haplotype
+GCF_963692335.1	fOsmEpe2.1	PRJEB64080	GCA_963692645.1	fOsmEpe2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Osmerus eperlanus	yes	haplotype
+GCF_963854185.1	fSarPil1.1	PRJEB67417	GCA_963854175.1	fSarPil1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Sardina pilchardus	yes	haplotype
+GCF_963921805.1	bPhaCar2.1	PRJEB70849	GCA_963921815.1	bPhaCar2.1 alternate haplotype	alternate-pseudohaplotype	Contig	Phalacrocorax carbo	yes	haplotype
+GCF_963924245.1	bChrRid1.1	PRJEB68288	GCA_963924255.1	bChrRid1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Chroicocephalus ridibundus	yes	haplotype
+GCF_963924675.1	mPhoPho1.1	PRJEB71542	GCA_963924725.1	mPhoPho1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Phocoena phocoena	yes	haplotype
+GCF_963924715.1	fThuThy2.1	PRJEB71424	GCA_963924655.1	fThuThy2.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Thunnus thynnus	yes	haplotype
+GCF_963930625.1	mMunRee1.1	PRJEB72164	GCA_963930625.2	mMunRee1.2	haploid	Chromosome	Muntiacus reevesi	no	same record (version bump or GCA/GCF pair)
+GCF_963930625.1	mMunRee1.1	PRJEB71430	GCA_963930665.2	mMunRee1.2 alternate haplotype	alternate-pseudohaplotype	Scaffold	Muntiacus reevesi	yes	haplotype
+GCF_963930695.1	fLabBer1.1	PRJEB64951	GCA_963930765.1	fLabBer1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Labrus bergylta	yes	haplotype
+GCF_963932015.1	bAnaAcu1.1	PRJEB64746	GCA_963932075.1	bAnaAcu1.1 alternate haplotype	alternate-pseudohaplotype	Scaffold	Anas acuta	yes	haplotype
+GCF_964237555.1	mOryCun1.1	PRJEB70400	GCA_964237575.1	mOryCun1.1 alternate haplotype	alternate-pseudohaplotype	Contig	Oryctolagus cuniculus	yes	haplotype
